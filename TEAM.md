@@ -1,111 +1,106 @@
-# Nhóm Day 20 — Phân công thực hiện
+# Nhóm N15 — Thu thập 10 clip, gán nhãn 200 frame
 
-- **Level:** L2.
-- **Hình thức:** nhóm 5 người.
-- **Nhóm trưởng:** Nguyễn Gia Huy.
-- **Số nhóm:** 15.
-- **Mã nhóm thống nhất dùng cho script và tên XML:** `N15` — lead đã xác nhận có thể dùng định dạng `N15` hoặc `015`; nhóm chọn `N15` và dùng nhất quán. Không chạy lại bằng `015` vì sẽ cho kết quả phân clip khác.
-- **Repo nộp bài:** `K5-L2-DAY20-NguyenGiaHuy-SVM`.
-- **Hạn nộp:** trước 23:59 giờ Việt Nam cùng ngày lab, trừ khi Coach thông báo khác.
-- **Tài khoản GitHub:** đã điền đủ 5 tài khoản trong bảng dưới đây; mỗi thành viên kiểm tra lại tài khoản của mình. MSSV gửi qua kênh riêng của lớp, không đưa lên fork public.
+- **Lớp:** K5-L2 · **nhóm:** N15 · **lead:** Nguyễn Gia Huy.
+- **Yêu cầu đang thực hiện theo lead:** tự thu thập 10 video giao thông Việt Nam, chọn 1 đoạn từ mỗi video; mỗi clip lấy 20 frame. Tổng **10 video nguồn khác nhau → 10 clip → 200 frame**.
+- **Chia đều:** 5 người × 2 clip/người × 20 frame/clip = **40 frame/người**.
+- **Quy ước thu thập của nhóm:** mỗi clip dài 10 giây; lấy 2 frame/giây, cách nhau 0,5 giây. Đây là cách nhóm triển khai yêu cầu 20 frame, không phải thời lượng được trích từ đề mới.
+- **Nguồn chọn:** 10 dòng từ CSV metadata 30 clip do Coach gửi. Mã `VN01`–`VN10` là mã nội bộ mới; luôn lưu cả mã gốc để truy nguồn.
+- **Trạng thái:** mới lập kế hoạch; chưa tải, cắt video, trích ảnh, kiểm quyền riêng tư hoặc gán nhãn. Các mô tả cảnh/nhãn bên dưới lấy từ metadata, chưa được nhóm xác nhận bằng hình ảnh thực tế.
 
-Đây là kế hoạch phân công, không phải số liệu hay xác nhận công việc đã hoàn thành. Tên clip thật chỉ được xác định bằng `submission/session.md` do lệnh `session assign` tạo từ mã nhóm, session code và pool của Coach. Không tự chọn clip thay thế.
+Kế hoạch này thay phân công chờ pool/session trong TEAM.md theo yêu cầu mới của lead. Không cần tạo `pool.txt` hay chạy `session assign` cho công việc thu thập này. README/SUBMISSION và script hiện có vẫn mô tả bài 7 clip × 50 frame; chưa được sửa để chấm bộ 10 × 20. Không dùng `session verify --submission` hiện tại để khẳng định bộ 200 frame đạt yêu cầu. Các hồ sơ chấm/nộp cuối cùng cần đối chiếu hướng dẫn Coach áp dụng cho yêu cầu mới.
 
-**Trạng thái phân clip:** chưa tạo `submission/session.md`. Lead đã nhận mã phiên và CSV metadata gồm 30 clip, nhưng máy hiện chưa có `data/pool.txt` chuẩn và bộ video trong `data/clips/`. Link trong metadata trỏ tới video YouTube nguồn kèm mốc thời gian; chưa phải link tải clip 10 giây đã xử lý. Lead cần nhận pool và bộ clip của Coach trước khi chạy phân clip; không tự lấy các dòng đầu metadata làm clip được giao.
+## 1. Mỗi thành viên phụ trách 2 clip
 
-**Việc có thể làm ngay sau khi pull:** cả 5 người kiểm tra tài khoản GitHub trong bảng, chạy kiểm tra máy theo README và đọc các quy tắc bên dưới. Huy nhận pool/bộ clip và nguồn pre-label từ Coach; Khải chuẩn bị chạy các script bằng `--help`; Khánh, Việt và Minh xem taxonomy và thao tác Track mode. Bảng clip cụ thể sẽ được Huy cập nhật sau khi có session; các annotator chờ bảng này trước khi tạo task gán nhãn. Chỉ lead cần chạy phân clip, các thành viên dùng cùng `submission/session.md`.
+| Thành viên | GitHub | Bí danh | Clip phụ trách | Frame toàn nhóm | Người kiểm chéo | Việc kiêm nhiệm |
+|---|---|---|---|---|---|---|
+| Nguyễn Quốc Khánh | `kanzh24` | `khanh` | VN01, VN02 | F001–F040 (40 frame) | Nguyễn Quốc Việt | Kiểm tên ảnh, số lượng và mốc thời gian toàn bộ 200 frame. |
+| Nguyễn Quốc Việt | `nguyenquocviet1002` | `viet` | VN03, VN04 | F041–F080 (40 frame) | Đoàn Quang Minh | Tổng hợp nguồn video, giấy phép do nguồn công bố và ghi chú thu thập. |
+| Đoàn Quang Minh | `doanquangminh14` | `minh` | VN05, VN06 | F081–F120 (40 frame) | Mai Quang Khải | Tổng hợp ca khó thực tế do cả 5 người ghi lại, kèm clip/frame. |
+| Mai Quang Khải | `twilightzone2914` | `khai` | VN07, VN08 | F121–F160 (40 frame) | Nguyễn Gia Huy | Tổng hợp QA; kiểm export và dữ liệu sau khi mọi người đã bàn giao. |
+| Nguyễn Gia Huy | `VamosHuiJia` | `huy` | VN09, VN10 | F161–F200 (40 frame) | Nguyễn Quốc Khánh | Lead: chốt phạm vi nhãn cùng nhóm, quản lý tiến độ, tổng hợp hồ sơ và slide. |
 
-## 1. Thành viên và trách nhiệm
+Tất cả 5 người đều tự thu thập, chuẩn bị và gán đủ 40 frame của mình; việc kiêm nhiệm không thay thế phần gán nhãn. Kiểm chéo diễn ra sau khi người gán đã lưu bản đầu tiên. Không chia 20 frame của cùng 1 clip cho 2 người trong kế hoạch này.
 
-| Thành viên | Tài khoản GitHub | Bí danh XML | Vai vòng 1 → vòng 2 | Phần việc chịu trách nhiệm |
-|---|---|---|---|---|
-| Nguyễn Quốc Khánh | kanzh24 | `khanh` | Annotator A → Annotator A, sau đó kiểm chéo | Gán overlap độc lập ở v0 và v1; phụ trách clip riêng 1–2; sau khi xuất v1 và đo IAA, kiểm 2 clip riêng của Việt. |
-| Nguyễn Quốc Việt | nguyenquocviet1002 | `viet` | Annotator B, đầu mối pre-label → Annotator B, sau đó kiểm chéo | Gán overlap độc lập ở v0 và v1; phụ trách clip riêng 3–4; review pre-label trên 1 clip riêng được phân có nguồn Coach cấp; sau khi xuất v1 và đo IAA, kiểm 2 clip riêng của Minh. |
-| Đoàn Quang Minh | doanquangminh14 | `minh` | Annotator C → Annotator C, sau đó kiểm chéo | Gán overlap độc lập ở v0 và v1; phụ trách clip riêng 5–6; sau khi xuất v1 và đo IAA, kiểm 2 clip riêng của Khánh. |
-| Mai Quang Khải | twilightzone2914 | `khai` | Reviewer / QA → Reviewer / QA, chủ trì phân xử | Chạy báo cáo pre-label, kiểm track và IAA 2 vòng; tạo team-gold sau khi đủ v1 độc lập; tổng hợp và đối chiếu QC với XML; tạo báo cáo Gold. |
-| Nguyễn Gia Huy | VamosHuiJia | `huy` | Lead, Data lead, Guideline owner → Lead, kiểm chéo và đóng gói | Nhận dữ liệu/mã nhóm; tạo session; quản lý guideline, edge cases, CR và changelog; kiểm mẫu overlap team-gold; tổng hợp memo, metadata, slide và gói nộp. |
+## 2. Link nguồn và đoạn cần lấy
 
-Ba annotator giữ nguyên người và bí danh từ v0 sang v1. Chỉ chuyển sang kiểm chéo và phân xử sau khi đã lưu các bản v1 độc lập và đo IAA. Bí danh `team-gold` dành riêng cho bản phân xử, không đại diện cho một annotator.
+Mở link đúng hàng, xem đoạn đã chọn và xác nhận cảnh sử dụng được trước khi thu thập. Khoảng thời gian là `[bắt đầu, kết thúc)`: không lấy thêm ảnh tại thời điểm kết thúc. Mỗi hàng lấy 20 frame tại start + 0,0; 0,5; …; 9,5 giây.
 
-## 2. Chia clip và mẫu QC
+| Người làm | Clip mới / mã metadata | Link video nguồn | Đoạn 10 giây trên video gốc | Frame toàn nhóm | Cảnh / phần tử được metadata gợi ý |
+|---|---|---|---|---|---|
+| Nguyễn Quốc Khánh | **VN01** / `clip_023` | [Mở video](https://youtu.be/mLbwXWPyGmc?t=1276) | 00:21:16 → 00:21:26 | F001–F020 | day; `traffic_light` |
+| Nguyễn Quốc Khánh | **VN02** / `clip_084` | [Mở video](https://youtu.be/Gb8T3j2H890?t=867) | 00:14:27 → 00:14:37 | F021–F040 | night; `traffic_light / traffic_sign` |
+| Nguyễn Quốc Việt | **VN03** / `clip_126` | [Mở video](https://youtu.be/jQInS_5SpD8?t=332) | 00:05:32 → 00:05:42 | F041–F060 | dusk; `road_curb` |
+| Nguyễn Quốc Việt | **VN04** / `clip_226` | [Mở video](https://youtu.be/5blZbTi2DfM?t=812) | 00:13:32 → 00:13:42 | F061–F080 | day; `road_curb` |
+| Đoàn Quang Minh | **VN05** / `clip_011` | [Mở video](https://youtu.be/6JuxWcAf-wM?t=2113) | 00:35:13 → 00:35:23 | F081–F100 | day; `road_arrow / traffic_light` |
+| Đoàn Quang Minh | **VN06** / `clip_406` | [Mở video](https://youtu.be/Cm6lvWc9c8E?t=476) | 00:07:56 → 00:08:06 | F101–F120 | day; `road_curb` |
+| Mai Quang Khải | **VN07** / `clip_083` | [Mở video](https://youtu.be/qJgXIqXMUhc?t=2410) | 00:40:10 → 00:40:20 | F121–F140 | day; `traffic_sign` |
+| Mai Quang Khải | **VN08** / `clip_086` | [Mở video](https://youtu.be/ESAeLT-WZdY?t=2264) | 00:37:44 → 00:37:54 | F141–F160 | night; `lane` |
+| Nguyễn Gia Huy | **VN09** / `clip_024` | [Mở video](https://youtu.be/_z6S_QwVaqw?t=679) | 00:11:19 → 00:11:29 | F161–F180 | day; `road_curb` |
+| Nguyễn Gia Huy | **VN10** / `clip_233` | [Mở video](https://youtu.be/4CFpQ8JSOAk?t=332) | 00:05:32 → 00:05:42 | F181–F200 | day; `crosswalk` |
 
-Huy điền cột mã clip từ `submission/session.md` trước khi giao việc. “Riêng 1–6” là thứ tự clip riêng trong session, không phải tên file `clip_01`–`clip_06`.
+Theo metadata, lựa chọn này gồm 7 đoạn ban ngày, 1 đoạn chạng vạng và 2 đoạn ban đêm, từ 10 ID video YouTube khác nhau. Chưa xác nhận được khả năng mở/tải của toàn bộ link. Nếu link hỏng, cảnh không phù hợp hoặc quyền sử dụng chưa rõ, báo Huy trước khi đổi; cập nhật nguồn và mốc thời gian trong cả TEAM.md lẫn kế hoạch frame.
 
-| Clip theo session | Mã clip thật | Người gán | Người kiểm sau vòng 2 | Mục tiêu mẫu QC |
-|---|---|---|---|---:|
-| Overlap | CHỜ SESSION | Khánh, Việt, Minh — 3 task độc lập | Huy kiểm bản team-gold do Khải chủ trì phân xử | 10 |
-| Riêng 1 | CHỜ SESSION | Khánh | Minh | 10 |
-| Riêng 2 | CHỜ SESSION | Khánh | Minh | 10 |
-| Riêng 3 | CHỜ SESSION | Việt | Khánh | 10 |
-| Riêng 4 | CHỜ SESSION | Việt | Khánh | 10 |
-| Riêng 5 | CHỜ SESSION | Minh | Việt | 10 |
-| Riêng 6 | CHỜ SESSION | Minh | Việt | 10 |
+## 3. Làm video, clip hay ảnh?
 
-- **Kế hoạch QC: 70 nhãn phân biệt**, không phải số đã kiểm. Yêu cầu bài là ít nhất 60 nhãn hợp lệ, có mẫu ở mọi clip bắt buộc có nhãn.
-- Lấy mẫu ở đầu, giữa và cuối clip. Nếu clip ít nhãn, lấy theo số thực có và bù từ clip bắt buộc khác. Clip có 0 nhãn phải được mở lại trong CVAT để xác nhận.
-- Dùng XML cuối của clip riêng và XML team-gold của overlap. Mỗi nhãn xác định bởi `clip,frame,track_id` trong đúng XML nguồn.
-- Một nhãn có nhiều lỗi có thể có nhiều dòng, nhưng vẫn chỉ tính 1 nhãn đã kiểm. Giữ cùng `label_id` cho các dòng của nhãn đó.
-- Hai clip stretch là tùy chọn, không tính vào mẫu QC bắt buộc.
+1. **Video nguồn:** video dài trên YouTube theo link được giao; mỗi thành viên phụ trách 2 video khác nhau. Dùng bản tải mà nguồn/Coach cho phép hoặc bản được chia sẻ hợp lệ; không mặc định dán link YouTube sẽ nạp được video vào CVAT.
+2. **Clip:** đoạn 10 giây cắt từ video nguồn theo bảng. Đặt tên `VN01.mp4` … `VN10.mp4`, giữ video nguồn riêng để đối chiếu. Nếu lưu clip, bỏ âm thanh và thống nhất bề rộng 1280 px, giữ tỷ lệ hình.
+3. **Frame cần gán:** đúng 20 ảnh khác thời điểm trong mỗi clip; không phải 20 đối tượng và không phải mọi frame gốc của video. 20 ảnh tại 0,0; 0,5; …; 9,5 giây bao phủ đoạn 10 giây. Không thêm ảnh ở 10,0 giây vì sẽ thành 21 ảnh.
+4. **Tên ảnh:** `VN01_f000.jpg` … `VN01_f019.jpg`; clip khác thay tiền tố. `f000` là ảnh mẫu đầu tiên của clip, không phải số thứ tự frame trong video YouTube gốc. `F001`–`F200` là mã kiểm đếm toàn nhóm, không dùng để sửa ID trong XML CVAT.
+5. **Ví dụ VN01:** cắt 00:21:16 → 00:21:26; ảnh đầu ở 00:21:16.0, ảnh thứ hai ở 00:21:16.5, ảnh cuối ở 00:21:25.5. Toàn bộ 200 mốc cụ thể có trong [FRAME_PLAN.md](assignments/FRAME_PLAN.md).
 
-## 3. Thứ tự thực hiện và bàn giao
+## 4. Cách lấy đúng 20 frame và đưa vào CVAT
 
-| Bước | Người chủ trì | Việc và điều kiện bàn giao |
-|---|---|---|
-| 0. Setup và session | Huy; cả nhóm kiểm máy | Nhận mã nhóm, session code, pool clip, `pool.txt`, nguồn pre-label và kênh CR từ Coach. Chạy setup/selftest; tạo `submission/session.md`; điền bảng clip. Không gán trước khi phiên bắt đầu. |
-| 1. Guideline v0 — 20 phút | Huy; cả 5 người góp ý | Chọn 4–5 lớp có trong clip và dùng cùng phạm vi ở cả 2 vòng; viết 5 quy tắc có Rule ID; thử 3 frame; ghi ít nhất 3 ca khó ban đầu. Xuất guideline v0 tối đa 1 trang PDF. |
-| 2. Pre-label — 20 phút | Việt review; Khải chạy báo cáo | Dùng 1 clip riêng được phân có nguồn Coach cấp. Review tối đa 10 track đầu theo ID; giữ XML gốc, xuất XML đã sửa và ghi ID đã review từ XML gốc. Đo accept/edit/delete và missed; giải thích tối đa 3 ví dụ missed thực tế. |
-| 3. Vòng 1 — 35 phút | Khánh, Việt, Minh | Gán overlap độc lập theo v0, xuất 3 XML vào `cvat_export/v0/` trước khi trao đổi ở Task 5; tiếp tục clip riêng. Không chia sẻ bản overlap để người khác chép nhãn. |
-| 4. IAA v0 — 20 phút | Khải | Chạy IAA trên 3 bản overlap v0. Dùng bảng số liệu để xác định ca cần xem; ghi bằng chứng clip/frame cho phần trao đổi ở Task 5, tối đa 3 bất đồng thực tế. |
-| 5. Triage và guideline v1 — 20 phút | Huy; cả nhóm phân tích | Hoàn thiện ít nhất 5 ca khó; gửi ít nhất 3 CR theo kênh Coach. Theo dõi để có ít nhất 1 CR được duyệt theo rubric. Chỉ áp dụng CR đã duyệt; xuất guideline v1 và changelog. |
-| 6a. Vòng 2 và IAA | Khánh, Việt, Minh; Khải đo | Cùng 3 annotator gán theo quy tắc đang có hiệu lực; xuất overlap v1 độc lập và đủ 6 clip riêng cuối. Khải tạo báo cáo IAA 2 vòng trước khi kiểm chéo/phân xử. |
-| 6b. Team-gold, kiểm chéo và QA | Khải; Huy và 3 annotator kiểm theo bảng | Khải tạo task mới cho overlap đủ 50 frame, đối chiếu các bản v1 và phân xử. Xuất team-gold; lấy mẫu QC; xác nhận cảnh báo track trên CVAT; tạo Gold report. Task 6 có tổng thời lượng hướng dẫn 25 phút. |
-| 7. Trình bày và đóng gói | Huy tổng hợp; cả nhóm cung cấp nội dung | Hoàn thiện 5 slide, memo và metadata; mỗi người trả lời 3 câu exit ticket, nhóm trả lời 3 câu retro hoặc điền form Coach. Kiểm toàn bộ hồ sơ trước khi push. |
+**Cách A — chuẩn bị 20 ảnh rời:** dùng công cụ biên tập/trích ảnh có hỗ trợ lấy mẫu theo thời gian; đặt đoạn dài 10 giây, tốc độ lấy ảnh 2 fps và kiểm đầu ra đúng 20 ảnh theo kế hoạch. Chọn ảnh gần nhất với từng mốc từ video gốc, không nhân bản ảnh để đủ số lượng. Đổi tên theo mục 3, kiểm nội dung và làm mờ khuôn mặt/biển số rõ trước khi chia sẻ. Sau đó tạo 1 task ảnh cho 1 clip, đưa đúng 20 ảnh đã xử lý vào task; không lọc bớt ảnh lần nữa.
 
-Mỗi annotator ghi lại ca khó gặp thực tế trong lúc làm: clip, frame, XML/track ID, mô tả và Rule ID. Có thể chuẩn bị 2 ca ứng viên/người để nhóm chọn và hoàn thiện ít nhất 5 ca; không tạo ca giả để đủ số lượng.
+**Cách B — gán video bằng CVAT:** cắt clip 10 giây, rồi dùng Start frame / Stop frame / Frame step để chọn 20 frame. Với clip có fps cố định chẵn, dùng bảng dưới. Luôn kiểm CVAT thực tế có đúng 20 frame được chọn; fps là fps của file clip, không phải chất lượng phát YouTube.
 
-## 4. Tệp phụ trách và tiêu chí hoàn thành
+| FPS thật của clip | Start frame | Stop frame (bao gồm) | Frame step | Các frame nguồn dự kiến | Số frame mẫu |
+|---:|---:|---:|---:|---|---:|
+| 24 | 0 | 228 | 12 | 0, 12, …, 228 | 20 |
+| 30 | 0 | 285 | 15 | 0, 15, …, 285 | 20 |
+| 60 | 0 | 570 | 30 | 0, 30, …, 570 | 20 |
+| 2 (đã lấy mẫu trước) | 0 | 19 | 1 | 0, 1, …, 19 | 20 |
 
-Các đường dẫn dưới đây nằm trong `submission/`, trừ `TEAM.md` ở thư mục gốc.
+Clip 25 fps, 29,97 fps hoặc fps biến thiên không áp nguyên bảng trên. Ưu tiên cách A theo timestamp, hoặc xuất lại clip 10 giây ở 2 fps cố định bằng công cụ biên tập rồi kiểm đủ 20 frame. Không làm tròn 29,97 thành 30 rồi khẳng định thời gian chính xác. Với video task, ID frame trong XML có thể theo frame nguồn; lưu liên hệ với các mốc mẫu, không tự đánh lại ID export.
 
-| Tệp / thư mục | Người phụ trách | Tiêu chí bàn giao |
-|---|---|---|
-| `TEAM.md`, `session.md` | Huy | Đủ 5 tài khoản GitHub và phân công; session đúng mã nhóm và pool, giữ nguyên nội dung script tạo. |
-| `guideline_v0.pdf`, `guideline_v1.pdf` | Huy; cả nhóm góp ý | V0 tối đa 1 trang; 4–5 lớp và lý do chọn; 5 quy tắc có Rule ID. V1 chỉ áp dụng CR đã duyệt. |
-| `changelog.md`, `edge_cases.csv`, `cr_ids.txt` hoặc `cr_form.csv` | Huy; cả nhóm cung cấp bằng chứng | Ít nhất 5 ca khó và 3 CR; lưu trạng thái, bằng chứng phản hồi và ít nhất 1 CR được duyệt theo rubric. Rule ID khớp giữa các tệp. |
-| `cvat_export/v0/` | Khánh, Việt, Minh | 3 XML overlap độc lập, cùng 50 frame, lưu trước khi trao đổi/sửa theo kết quả nhóm. |
-| `cvat_export/v1/` | Khánh, Việt, Minh; Khải phụ trách gold | 10 XML: 3 overlap độc lập + 6 clip riêng cuối + 1 overlap team-gold. Mỗi XML đủ 50 frame, đúng CVAT for video 1.1. |
-| `prelabel/`, `prelabel_report.md` | Việt bàn giao XML và ghi chú; Khải chạy báo cáo | 2 XML gốc/đã sửa; nguồn model, ID đã review và số liệu đo thật. |
-| `iaa_report.md` | Khải; annotator giải thích bất đồng | Đo 2 vòng với cùng overlap và 3 annotator; có F1, độ lệch polyline, kappa, α và CI 95%, ID switch, flicker; ghi lý do nếu chỉ số chưa đo được. Nhóm tự viết phần phân tích. |
-| `qc2_sheet.csv` | Khải tổng hợp; từng người kiểm điền dòng của mình | Ít nhất 60 nhãn hợp lệ trên các clip bắt buộc có nhãn. Dòng lỗi có mã QC, mức độ và Rule ID; nhãn đạt để trống cả mã lỗi và mức độ. |
-| `gold_report.md` | Khải | Chạy `gold_compare --gold` trên 3 overlap v1 độc lập, team-gold và QC cuối; dùng đúng session và thư mục export v1. |
-| `decision.md` | Huy; Khải đối chiếu số liệu | Memo 5 dòng, đúng 1 quyết định khớp Gold report; có cỡ mẫu và số liệu QC thật. |
-| `clip_metadata.csv` | Huy | Nguồn, giấy phép và cách xử lý dữ liệu nhạy cảm theo thông tin Coach cấp. |
-| `present.pdf` | Huy tổng hợp | 5 slide: (1) Việt cung cấp clip/pre-label; (2) Huy cung cấp quy trình/phân vai; (3) Khải cung cấp IAA v0→v1; (4) Khánh và Minh cung cấp 2 edge case cùng CR/kết quả duyệt; (5) Huy và Khải cung cấp quyết định và 1 bài học. |
-| `exit_ticket_retro.md` hoặc form Coach | Cả 5 người; Huy tổng hợp retro | Mỗi thành viên trả lời 3 câu tự chấm dưới tài khoản GitHub; nhóm trả lời 3 câu retro một lần, hoặc nộp form theo Coach. |
+Tạo tên task `N15_VN01_khanh` theo mã clip và bí danh. Dùng project có labels từ `cvat/labels.json`. Task ảnh dùng kiểu gán ảnh; task video cần giữ ID theo thời gian bằng Track mode. Export theo đúng kiểu task và định dạng Coach yêu cầu; ảnh rời và video không mặc định dùng chung các script đo video. Tham khảo [tài liệu CVAT về Start/Stop frame và Frame step](https://docs.cvat.ai/docs/workspace/tasks-page/).
 
-## 5. Quy tắc phối hợp
+## 5. Nhãn và ghi nhận thực tế
 
-1. Huy là đầu mối tích hợp. Mỗi người bàn giao đúng tệp/phần việc; thống nhất với người phụ trách trước khi sửa tệp chung để tránh ghi đè.
-2. Đặt XML theo `MA_NHOM_MA_CLIP_BI_DANH.xml`; cùng người dùng cùng bí danh ở v0/v1. Bản phân xử dùng `team-gold`. Dùng Track mode, export CVAT for video 1.1 và tắt Save images.
-3. Phân loại ca khó: A = một người sai; B = quy tắc mơ hồ; C = frame quá khó, có thể chấp nhận không gán. Chỉ B/C dẫn đến đổi guideline. Coach hoặc người được Coach chỉ định duyệt CR; Huy không tự duyệt thay Coach.
-4. CR chờ duyệt/từ chối không được áp dụng. Nếu chưa CR nào được duyệt, giữ nội dung v0 cho v1 và ghi `Chưa áp dụng thay đổi`. Nếu nhãn trong mẫu QC vẫn mơ hồ do quy tắc chờ duyệt, ghi `ambiguous_pending=yes`; nộp đúng hạn với trạng thái thật.
-5. Giữ Rule ID nhất quán giữa guideline, edge cases, CR, changelog và QC. Mỗi kết luận trong báo cáo/slide/memo phải có số liệu hoặc bằng chứng cụ thể; không tự điền kết quả IAA, QC hay pre-label.
-6. Cảnh báo `check_tracks` là ứng viên cần xem lại trên CVAT. QCV-21, QCV-22, QCV-24 có mức `chính`; QCV-23 có mức `nhẹ`.
-7. Quyết định áp theo thứ tự: có ≥1 lỗi nặng hợp lệ → **↻ Rework**; phiếu sai → sửa và chạy lại; <60 nhãn hoặc thiếu mẫu clip bắt buộc có nhãn → kiểm thêm; lỗi chính >5% → **↻ Rework**; còn mơ hồ do CR chờ duyệt trong mẫu QC → **⏸ Hold**; còn lại → **✓ Release**.
-8. Không commit video, ảnh có mặt/biển số rõ, `.env`, MSSV, email cá nhân hoặc link nội bộ. Không bỏ qua XML trong `.gitignore`. Giữ export gốc ở máy, làm sạch metadata trên bản sao nộp bài bằng `py -m svmlab.cvat_video scrub submission`, rồi tạo lại các báo cáo từ XML cuối.
+- Cả nhóm đọc Road v2.0 và thống nhất 4–5 lớp trước khi bắt đầu gán, do Huy tổng hợp. Chưa chọn lớp thay cho nhóm và chưa viết quyết định guideline dựa trên cảnh chưa xem.
+- Chỉ gán phần tử đường theo taxonomy; không gán xe/người. Cột “phần tử gợi ý” trong bảng nguồn không giới hạn mỗi clip chỉ gán 1 lớp.
+- Người phụ trách kiểm đủ 20 frame/clip và gán mọi đối tượng thuộc phạm vi lớp đã thống nhất, có thể nhìn thấy trong frame. Frame thật sự không có đối tượng thuộc phạm vi được ghi nhận là không có; không thêm nhãn giả.
+- Cả 5 người ghi lại ca khó gặp thực tế với clip, tên ảnh/frame, mô tả và Rule ID đang dùng. Chưa có số liệu đồng thuận/QC thì không điền tỷ lệ hoặc kết luận chất lượng.
+- Metadata về giấy phép, làm mờ và pre-label trong CSV là thông tin về nguồn/gói Coach mô tả; không chứng minh bản tự tải đã làm mờ hoặc đã có pre-label. Người thu thập kiểm lại bản của mình.
 
-## 6. Checklist lead trước khi nộp
+## 6. Tệp mỗi người phải bàn giao
 
-- [x] Thống nhất mã nhóm dùng cho script là `N15`, điền đủ 5 tài khoản GitHub; từng thành viên kiểm tra lại tài khoản của mình.
-- [ ] Nhận `pool.txt`, bộ clip và nguồn pre-label từ Coach; chạy session bằng `N15`, điền tên 7 clip được giao.
-- [ ] Đủ tệp theo [SUBMISSION.md](SUBMISSION.md); đủ 3 XML v0, 10 XML v1 và 2 XML pre-label theo phương án phân công này.
-- [ ] Kiểm Rule ID, CR và phản hồi duyệt; giữ nguyên các bản overlap độc lập.
-- [ ] Chạy kiểm track cho từng XML v1 và xác nhận cảnh báo trên CVAT.
-- [ ] Làm sạch bản sao XML; chạy báo cáo pre-label, IAA 2 vòng và Gold từ dữ liệu cuối; điền phân tích bất đồng và memo.
-- [ ] QC có ít nhất 60 nhãn hợp lệ và đủ mẫu ở mọi clip bắt buộc có nhãn; quyết định khớp Gold report.
-- [ ] Đủ 5 slide, metadata, 5 phần exit ticket và retro nhóm; nếu dùng form, làm theo thông báo Coach.
-- [ ] Chạy `py -m svmlab.session verify --team MA_NHOM --code MA_PHIEN --pool data/pool.txt --submission submission` với mã thật. Nếu exit ticket/retro nộp form, thêm `--exit-ticket-in-form`. Sửa các mục báo lỗi và chạy lại.
-- [ ] Xem danh sách tệp staging, loại dữ liệu riêng tư; push `TEAM.md` và `submission/` lên nhánh nộp của fork public, kiểm nhánh `main` theo hướng dẫn nộp.
-- [ ] Mở fork bằng cửa sổ ẩn danh để xác nhận xem được bài. Cả 5 thành viên nộp cùng link fork trên LMS trước hạn.
+Mỗi người chuẩn bị **2 clip, 40 frame mẫu, 2 bản export annotation** (mỗi clip 1 bản) và ghi chú nguồn/ca khó. Nếu dùng task video và chưa xuất ảnh rời, bàn giao clip cùng danh sách 20 frame thực tế đã chọn trên CVAT; số ảnh rời còn thiếu phải ghi rõ, chưa tính hoàn thành bộ 200 ảnh.
 
-Tham chiếu: [README](README.md), [nhiệm vụ lab](lab/AGENTS.md), [hồ sơ và lệnh kiểm trước khi nộp](SUBMISSION.md), [rubric 100 điểm](Rubric.md).
+```text
+data/self_collected/                  # Lưu tại máy / kho lớp, không commit
+  sources/<alias>/                    # 2 video nguồn được phép sử dụng
+  clips/VN01.mp4                      # Đoạn 10 giây
+  frames/VN01/VN01_f000.jpg            # … đến VN01_f019.jpg
+
+submission/self_collected/<alias>/   # Hồ sơ do thành viên thực sự tạo
+  N15_VN01_<alias>.xml                # Hoặc định dạng export Coach yêu cầu
+  N15_VN02_<alias>.xml                # Thay bằng 2 mã clip đúng người
+  collection_notes.md                # Nguồn, thời gian, fps, cách lấy mẫu,
+                                     # xử lý riêng tư, số thực có, ca khó
+```
+
+Không đưa video hoặc ảnh chứa mặt/biển số rõ lên repo public. Thư mục `data/` đã được gitignore; thống nhất kho chia sẻ dữ liệu riêng trong lớp. Bản XML nộp cần làm sạch metadata tài khoản/link nội bộ. Chỉ đưa tệp bàn giao thật vào Git, không tạo sẵn nhãn hay số liệu giả.
+
+## 7. Checklist để bắt đầu và bàn giao
+
+- [ ] Mỗi người pull nhánh main, kiểm tài khoản GitHub và mở được 2 link của mình.
+- [ ] Huy cùng nhóm chốt phạm vi 4–5 lớp và cách gán; cả nhóm dùng cùng quy tắc.
+- [ ] Mỗi người đối chiếu 2 mốc cắt, xác nhận nguồn và quyền sử dụng; xử lý khuôn mặt/biển số trước khi chia sẻ.
+- [ ] Mỗi người chuẩn bị đủ 2 clip × 20 frame = 40 frame, đặt tên đúng và không lấy trùng timestamp.
+- [ ] Tạo 2 task/người; kiểm mỗi task có đúng 20 frame mẫu; gán và lưu 2 bản export.
+- [ ] Bàn giao cho người kiểm chéo trong bảng thành viên; sửa lỗi thực tế và xuất lại khi cần.
+- [ ] Khánh đối chiếu tổng 10 clip, 10 video nguồn, 200 frame; Việt tổng hợp metadata; Minh tổng hợp ca khó; Khải tổng hợp QA; Huy đóng gói theo yêu cầu Coach áp dụng.
+- [ ] Cả 5 người xác nhận hoàn thành phần của mình bằng số thực có; Huy tổng hợp trạng thái nộp.
+
+Kế hoạch thời gian chi tiết: [200 mốc frame](assignments/FRAME_PLAN.md). Dữ liệu kế hoạch để đối chiếu: [frame_plan.json](assignments/frame_plan.json). Đây là kế hoạch lấy mẫu, không phải bằng chứng đã thu thập/gán đủ 200 frame.

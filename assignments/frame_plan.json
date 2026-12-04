@@ -1,0 +1,1852 @@
+{
+  "schema_version": 1,
+  "team": "N15",
+  "scope": "self_collected_10_videos_10_clips_200_sampled_frames",
+  "source_note": "Selected from coach-supplied clip_metadata.csv; source metadata is not independently verified.",
+  "status": "planned_not_collected",
+  "clip_count": 10,
+  "frames_per_clip": 20,
+  "planned_total_frames": 200,
+  "clips": [
+    {
+      "clip_id": "VN01",
+      "source_metadata_id": "clip_023",
+      "owner": "Nguyễn Quốc Khánh",
+      "github": "kanzh24",
+      "alias": "khanh",
+      "reviewer": "Nguyễn Quốc Việt",
+      "source_url": "https://youtu.be/mLbwXWPyGmc?t=1276",
+      "source_description_as_supplied": "YouTube https://youtu.be/mLbwXWPyGmc?t=1276 | kênh: Cao Duy Phong | Lái xe vào trung tâm Nha Trang từ cao tốc Cam Lâm | Âm thanh đường phố thực tế",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "day",
+      "main_elements_as_supplied": "traffic_light",
+      "source_start_seconds": 1276,
+      "source_end_seconds_exclusive": 1286,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 1,
+      "global_frame_end": 20,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F001",
+          "relative_seconds": 0.0,
+          "source_seconds": 1276.0,
+          "source_time": "00:21:16.0",
+          "planned_image_name": "VN01_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F002",
+          "relative_seconds": 0.5,
+          "source_seconds": 1276.5,
+          "source_time": "00:21:16.5",
+          "planned_image_name": "VN01_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F003",
+          "relative_seconds": 1.0,
+          "source_seconds": 1277.0,
+          "source_time": "00:21:17.0",
+          "planned_image_name": "VN01_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F004",
+          "relative_seconds": 1.5,
+          "source_seconds": 1277.5,
+          "source_time": "00:21:17.5",
+          "planned_image_name": "VN01_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F005",
+          "relative_seconds": 2.0,
+          "source_seconds": 1278.0,
+          "source_time": "00:21:18.0",
+          "planned_image_name": "VN01_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F006",
+          "relative_seconds": 2.5,
+          "source_seconds": 1278.5,
+          "source_time": "00:21:18.5",
+          "planned_image_name": "VN01_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F007",
+          "relative_seconds": 3.0,
+          "source_seconds": 1279.0,
+          "source_time": "00:21:19.0",
+          "planned_image_name": "VN01_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F008",
+          "relative_seconds": 3.5,
+          "source_seconds": 1279.5,
+          "source_time": "00:21:19.5",
+          "planned_image_name": "VN01_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F009",
+          "relative_seconds": 4.0,
+          "source_seconds": 1280.0,
+          "source_time": "00:21:20.0",
+          "planned_image_name": "VN01_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F010",
+          "relative_seconds": 4.5,
+          "source_seconds": 1280.5,
+          "source_time": "00:21:20.5",
+          "planned_image_name": "VN01_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F011",
+          "relative_seconds": 5.0,
+          "source_seconds": 1281.0,
+          "source_time": "00:21:21.0",
+          "planned_image_name": "VN01_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F012",
+          "relative_seconds": 5.5,
+          "source_seconds": 1281.5,
+          "source_time": "00:21:21.5",
+          "planned_image_name": "VN01_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F013",
+          "relative_seconds": 6.0,
+          "source_seconds": 1282.0,
+          "source_time": "00:21:22.0",
+          "planned_image_name": "VN01_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F014",
+          "relative_seconds": 6.5,
+          "source_seconds": 1282.5,
+          "source_time": "00:21:22.5",
+          "planned_image_name": "VN01_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F015",
+          "relative_seconds": 7.0,
+          "source_seconds": 1283.0,
+          "source_time": "00:21:23.0",
+          "planned_image_name": "VN01_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F016",
+          "relative_seconds": 7.5,
+          "source_seconds": 1283.5,
+          "source_time": "00:21:23.5",
+          "planned_image_name": "VN01_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F017",
+          "relative_seconds": 8.0,
+          "source_seconds": 1284.0,
+          "source_time": "00:21:24.0",
+          "planned_image_name": "VN01_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F018",
+          "relative_seconds": 8.5,
+          "source_seconds": 1284.5,
+          "source_time": "00:21:24.5",
+          "planned_image_name": "VN01_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F019",
+          "relative_seconds": 9.0,
+          "source_seconds": 1285.0,
+          "source_time": "00:21:25.0",
+          "planned_image_name": "VN01_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F020",
+          "relative_seconds": 9.5,
+          "source_seconds": 1285.5,
+          "source_time": "00:21:25.5",
+          "planned_image_name": "VN01_f019.jpg"
+        }
+      ]
+    },
+    {
+      "clip_id": "VN02",
+      "source_metadata_id": "clip_084",
+      "owner": "Nguyễn Quốc Khánh",
+      "github": "kanzh24",
+      "alias": "khanh",
+      "reviewer": "Nguyễn Quốc Việt",
+      "source_url": "https://youtu.be/Gb8T3j2H890?t=867",
+      "source_description_as_supplied": "YouTube https://youtu.be/Gb8T3j2H890?t=867 | kênh: Vietnam Silent Routes | Hanoi Night Drive: Stunning City Lights Tour - Vietnam 4K",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "night",
+      "main_elements_as_supplied": "traffic_light / traffic_sign",
+      "source_start_seconds": 867,
+      "source_end_seconds_exclusive": 877,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 21,
+      "global_frame_end": 40,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F021",
+          "relative_seconds": 0.0,
+          "source_seconds": 867.0,
+          "source_time": "00:14:27.0",
+          "planned_image_name": "VN02_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F022",
+          "relative_seconds": 0.5,
+          "source_seconds": 867.5,
+          "source_time": "00:14:27.5",
+          "planned_image_name": "VN02_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F023",
+          "relative_seconds": 1.0,
+          "source_seconds": 868.0,
+          "source_time": "00:14:28.0",
+          "planned_image_name": "VN02_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F024",
+          "relative_seconds": 1.5,
+          "source_seconds": 868.5,
+          "source_time": "00:14:28.5",
+          "planned_image_name": "VN02_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F025",
+          "relative_seconds": 2.0,
+          "source_seconds": 869.0,
+          "source_time": "00:14:29.0",
+          "planned_image_name": "VN02_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F026",
+          "relative_seconds": 2.5,
+          "source_seconds": 869.5,
+          "source_time": "00:14:29.5",
+          "planned_image_name": "VN02_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F027",
+          "relative_seconds": 3.0,
+          "source_seconds": 870.0,
+          "source_time": "00:14:30.0",
+          "planned_image_name": "VN02_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F028",
+          "relative_seconds": 3.5,
+          "source_seconds": 870.5,
+          "source_time": "00:14:30.5",
+          "planned_image_name": "VN02_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F029",
+          "relative_seconds": 4.0,
+          "source_seconds": 871.0,
+          "source_time": "00:14:31.0",
+          "planned_image_name": "VN02_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F030",
+          "relative_seconds": 4.5,
+          "source_seconds": 871.5,
+          "source_time": "00:14:31.5",
+          "planned_image_name": "VN02_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F031",
+          "relative_seconds": 5.0,
+          "source_seconds": 872.0,
+          "source_time": "00:14:32.0",
+          "planned_image_name": "VN02_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F032",
+          "relative_seconds": 5.5,
+          "source_seconds": 872.5,
+          "source_time": "00:14:32.5",
+          "planned_image_name": "VN02_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F033",
+          "relative_seconds": 6.0,
+          "source_seconds": 873.0,
+          "source_time": "00:14:33.0",
+          "planned_image_name": "VN02_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F034",
+          "relative_seconds": 6.5,
+          "source_seconds": 873.5,
+          "source_time": "00:14:33.5",
+          "planned_image_name": "VN02_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F035",
+          "relative_seconds": 7.0,
+          "source_seconds": 874.0,
+          "source_time": "00:14:34.0",
+          "planned_image_name": "VN02_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F036",
+          "relative_seconds": 7.5,
+          "source_seconds": 874.5,
+          "source_time": "00:14:34.5",
+          "planned_image_name": "VN02_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F037",
+          "relative_seconds": 8.0,
+          "source_seconds": 875.0,
+          "source_time": "00:14:35.0",
+          "planned_image_name": "VN02_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F038",
+          "relative_seconds": 8.5,
+          "source_seconds": 875.5,
+          "source_time": "00:14:35.5",
+          "planned_image_name": "VN02_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F039",
+          "relative_seconds": 9.0,
+          "source_seconds": 876.0,
+          "source_time": "00:14:36.0",
+          "planned_image_name": "VN02_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F040",
+          "relative_seconds": 9.5,
+          "source_seconds": 876.5,
+          "source_time": "00:14:36.5",
+          "planned_image_name": "VN02_f019.jpg"
+        }
+      ]
+    },
+    {
+      "clip_id": "VN03",
+      "source_metadata_id": "clip_126",
+      "owner": "Nguyễn Quốc Việt",
+      "github": "nguyenquocviet1002",
+      "alias": "viet",
+      "reviewer": "Đoàn Quang Minh",
+      "source_url": "https://youtu.be/jQInS_5SpD8?t=332",
+      "source_description_as_supplied": "YouTube https://youtu.be/jQInS_5SpD8?t=332 | kênh: Cao Duy Phong | 🌆 Một chuyến lái xe ngắn lúc chạng vạng chiều Chủ nhật ở Sài Gòn 🚗",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "dusk",
+      "main_elements_as_supplied": "road_curb",
+      "source_start_seconds": 332,
+      "source_end_seconds_exclusive": 342,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 41,
+      "global_frame_end": 60,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F041",
+          "relative_seconds": 0.0,
+          "source_seconds": 332.0,
+          "source_time": "00:05:32.0",
+          "planned_image_name": "VN03_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F042",
+          "relative_seconds": 0.5,
+          "source_seconds": 332.5,
+          "source_time": "00:05:32.5",
+          "planned_image_name": "VN03_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F043",
+          "relative_seconds": 1.0,
+          "source_seconds": 333.0,
+          "source_time": "00:05:33.0",
+          "planned_image_name": "VN03_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F044",
+          "relative_seconds": 1.5,
+          "source_seconds": 333.5,
+          "source_time": "00:05:33.5",
+          "planned_image_name": "VN03_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F045",
+          "relative_seconds": 2.0,
+          "source_seconds": 334.0,
+          "source_time": "00:05:34.0",
+          "planned_image_name": "VN03_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F046",
+          "relative_seconds": 2.5,
+          "source_seconds": 334.5,
+          "source_time": "00:05:34.5",
+          "planned_image_name": "VN03_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F047",
+          "relative_seconds": 3.0,
+          "source_seconds": 335.0,
+          "source_time": "00:05:35.0",
+          "planned_image_name": "VN03_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F048",
+          "relative_seconds": 3.5,
+          "source_seconds": 335.5,
+          "source_time": "00:05:35.5",
+          "planned_image_name": "VN03_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F049",
+          "relative_seconds": 4.0,
+          "source_seconds": 336.0,
+          "source_time": "00:05:36.0",
+          "planned_image_name": "VN03_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F050",
+          "relative_seconds": 4.5,
+          "source_seconds": 336.5,
+          "source_time": "00:05:36.5",
+          "planned_image_name": "VN03_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F051",
+          "relative_seconds": 5.0,
+          "source_seconds": 337.0,
+          "source_time": "00:05:37.0",
+          "planned_image_name": "VN03_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F052",
+          "relative_seconds": 5.5,
+          "source_seconds": 337.5,
+          "source_time": "00:05:37.5",
+          "planned_image_name": "VN03_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F053",
+          "relative_seconds": 6.0,
+          "source_seconds": 338.0,
+          "source_time": "00:05:38.0",
+          "planned_image_name": "VN03_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F054",
+          "relative_seconds": 6.5,
+          "source_seconds": 338.5,
+          "source_time": "00:05:38.5",
+          "planned_image_name": "VN03_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F055",
+          "relative_seconds": 7.0,
+          "source_seconds": 339.0,
+          "source_time": "00:05:39.0",
+          "planned_image_name": "VN03_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F056",
+          "relative_seconds": 7.5,
+          "source_seconds": 339.5,
+          "source_time": "00:05:39.5",
+          "planned_image_name": "VN03_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F057",
+          "relative_seconds": 8.0,
+          "source_seconds": 340.0,
+          "source_time": "00:05:40.0",
+          "planned_image_name": "VN03_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F058",
+          "relative_seconds": 8.5,
+          "source_seconds": 340.5,
+          "source_time": "00:05:40.5",
+          "planned_image_name": "VN03_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F059",
+          "relative_seconds": 9.0,
+          "source_seconds": 341.0,
+          "source_time": "00:05:41.0",
+          "planned_image_name": "VN03_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F060",
+          "relative_seconds": 9.5,
+          "source_seconds": 341.5,
+          "source_time": "00:05:41.5",
+          "planned_image_name": "VN03_f019.jpg"
+        }
+      ]
+    },
+    {
+      "clip_id": "VN04",
+      "source_metadata_id": "clip_226",
+      "owner": "Nguyễn Quốc Việt",
+      "github": "nguyenquocviet1002",
+      "alias": "viet",
+      "reviewer": "Đoàn Quang Minh",
+      "source_url": "https://youtu.be/5blZbTi2DfM?t=812",
+      "source_description_as_supplied": "YouTube https://youtu.be/5blZbTi2DfM?t=812 | kênh: Vietnam Silent Routes | 4K Driving Tour: Explore West Lake Hanoi | Hanoi City Tour In Autumn",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "day",
+      "main_elements_as_supplied": "road_curb",
+      "source_start_seconds": 812,
+      "source_end_seconds_exclusive": 822,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 61,
+      "global_frame_end": 80,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F061",
+          "relative_seconds": 0.0,
+          "source_seconds": 812.0,
+          "source_time": "00:13:32.0",
+          "planned_image_name": "VN04_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F062",
+          "relative_seconds": 0.5,
+          "source_seconds": 812.5,
+          "source_time": "00:13:32.5",
+          "planned_image_name": "VN04_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F063",
+          "relative_seconds": 1.0,
+          "source_seconds": 813.0,
+          "source_time": "00:13:33.0",
+          "planned_image_name": "VN04_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F064",
+          "relative_seconds": 1.5,
+          "source_seconds": 813.5,
+          "source_time": "00:13:33.5",
+          "planned_image_name": "VN04_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F065",
+          "relative_seconds": 2.0,
+          "source_seconds": 814.0,
+          "source_time": "00:13:34.0",
+          "planned_image_name": "VN04_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F066",
+          "relative_seconds": 2.5,
+          "source_seconds": 814.5,
+          "source_time": "00:13:34.5",
+          "planned_image_name": "VN04_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F067",
+          "relative_seconds": 3.0,
+          "source_seconds": 815.0,
+          "source_time": "00:13:35.0",
+          "planned_image_name": "VN04_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F068",
+          "relative_seconds": 3.5,
+          "source_seconds": 815.5,
+          "source_time": "00:13:35.5",
+          "planned_image_name": "VN04_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F069",
+          "relative_seconds": 4.0,
+          "source_seconds": 816.0,
+          "source_time": "00:13:36.0",
+          "planned_image_name": "VN04_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F070",
+          "relative_seconds": 4.5,
+          "source_seconds": 816.5,
+          "source_time": "00:13:36.5",
+          "planned_image_name": "VN04_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F071",
+          "relative_seconds": 5.0,
+          "source_seconds": 817.0,
+          "source_time": "00:13:37.0",
+          "planned_image_name": "VN04_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F072",
+          "relative_seconds": 5.5,
+          "source_seconds": 817.5,
+          "source_time": "00:13:37.5",
+          "planned_image_name": "VN04_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F073",
+          "relative_seconds": 6.0,
+          "source_seconds": 818.0,
+          "source_time": "00:13:38.0",
+          "planned_image_name": "VN04_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F074",
+          "relative_seconds": 6.5,
+          "source_seconds": 818.5,
+          "source_time": "00:13:38.5",
+          "planned_image_name": "VN04_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F075",
+          "relative_seconds": 7.0,
+          "source_seconds": 819.0,
+          "source_time": "00:13:39.0",
+          "planned_image_name": "VN04_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F076",
+          "relative_seconds": 7.5,
+          "source_seconds": 819.5,
+          "source_time": "00:13:39.5",
+          "planned_image_name": "VN04_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F077",
+          "relative_seconds": 8.0,
+          "source_seconds": 820.0,
+          "source_time": "00:13:40.0",
+          "planned_image_name": "VN04_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F078",
+          "relative_seconds": 8.5,
+          "source_seconds": 820.5,
+          "source_time": "00:13:40.5",
+          "planned_image_name": "VN04_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F079",
+          "relative_seconds": 9.0,
+          "source_seconds": 821.0,
+          "source_time": "00:13:41.0",
+          "planned_image_name": "VN04_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F080",
+          "relative_seconds": 9.5,
+          "source_seconds": 821.5,
+          "source_time": "00:13:41.5",
+          "planned_image_name": "VN04_f019.jpg"
+        }
+      ]
+    },
+    {
+      "clip_id": "VN05",
+      "source_metadata_id": "clip_011",
+      "owner": "Đoàn Quang Minh",
+      "github": "doanquangminh14",
+      "alias": "minh",
+      "reviewer": "Mai Quang Khải",
+      "source_url": "https://youtu.be/6JuxWcAf-wM?t=2113",
+      "source_description_as_supplied": "YouTube https://youtu.be/6JuxWcAf-wM?t=2113 | kênh: Vietnam Silent Routes | Driving Hanoi 4K - Sunny Winter Drive - Vietnam",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "day",
+      "main_elements_as_supplied": "road_arrow / traffic_light",
+      "source_start_seconds": 2113,
+      "source_end_seconds_exclusive": 2123,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 81,
+      "global_frame_end": 100,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F081",
+          "relative_seconds": 0.0,
+          "source_seconds": 2113.0,
+          "source_time": "00:35:13.0",
+          "planned_image_name": "VN05_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F082",
+          "relative_seconds": 0.5,
+          "source_seconds": 2113.5,
+          "source_time": "00:35:13.5",
+          "planned_image_name": "VN05_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F083",
+          "relative_seconds": 1.0,
+          "source_seconds": 2114.0,
+          "source_time": "00:35:14.0",
+          "planned_image_name": "VN05_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F084",
+          "relative_seconds": 1.5,
+          "source_seconds": 2114.5,
+          "source_time": "00:35:14.5",
+          "planned_image_name": "VN05_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F085",
+          "relative_seconds": 2.0,
+          "source_seconds": 2115.0,
+          "source_time": "00:35:15.0",
+          "planned_image_name": "VN05_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F086",
+          "relative_seconds": 2.5,
+          "source_seconds": 2115.5,
+          "source_time": "00:35:15.5",
+          "planned_image_name": "VN05_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F087",
+          "relative_seconds": 3.0,
+          "source_seconds": 2116.0,
+          "source_time": "00:35:16.0",
+          "planned_image_name": "VN05_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F088",
+          "relative_seconds": 3.5,
+          "source_seconds": 2116.5,
+          "source_time": "00:35:16.5",
+          "planned_image_name": "VN05_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F089",
+          "relative_seconds": 4.0,
+          "source_seconds": 2117.0,
+          "source_time": "00:35:17.0",
+          "planned_image_name": "VN05_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F090",
+          "relative_seconds": 4.5,
+          "source_seconds": 2117.5,
+          "source_time": "00:35:17.5",
+          "planned_image_name": "VN05_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F091",
+          "relative_seconds": 5.0,
+          "source_seconds": 2118.0,
+          "source_time": "00:35:18.0",
+          "planned_image_name": "VN05_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F092",
+          "relative_seconds": 5.5,
+          "source_seconds": 2118.5,
+          "source_time": "00:35:18.5",
+          "planned_image_name": "VN05_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F093",
+          "relative_seconds": 6.0,
+          "source_seconds": 2119.0,
+          "source_time": "00:35:19.0",
+          "planned_image_name": "VN05_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F094",
+          "relative_seconds": 6.5,
+          "source_seconds": 2119.5,
+          "source_time": "00:35:19.5",
+          "planned_image_name": "VN05_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F095",
+          "relative_seconds": 7.0,
+          "source_seconds": 2120.0,
+          "source_time": "00:35:20.0",
+          "planned_image_name": "VN05_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F096",
+          "relative_seconds": 7.5,
+          "source_seconds": 2120.5,
+          "source_time": "00:35:20.5",
+          "planned_image_name": "VN05_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F097",
+          "relative_seconds": 8.0,
+          "source_seconds": 2121.0,
+          "source_time": "00:35:21.0",
+          "planned_image_name": "VN05_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F098",
+          "relative_seconds": 8.5,
+          "source_seconds": 2121.5,
+          "source_time": "00:35:21.5",
+          "planned_image_name": "VN05_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F099",
+          "relative_seconds": 9.0,
+          "source_seconds": 2122.0,
+          "source_time": "00:35:22.0",
+          "planned_image_name": "VN05_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F100",
+          "relative_seconds": 9.5,
+          "source_seconds": 2122.5,
+          "source_time": "00:35:22.5",
+          "planned_image_name": "VN05_f019.jpg"
+        }
+      ]
+    },
+    {
+      "clip_id": "VN06",
+      "source_metadata_id": "clip_406",
+      "owner": "Đoàn Quang Minh",
+      "github": "doanquangminh14",
+      "alias": "minh",
+      "reviewer": "Mai Quang Khải",
+      "source_url": "https://youtu.be/Cm6lvWc9c8E?t=476",
+      "source_description_as_supplied": "YouTube https://youtu.be/Cm6lvWc9c8E?t=476 | kênh: Vietnam Silent Routes | Autumn in Hanoi - A Stunning 4K Driving Tour Through the City's Beauty",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "day",
+      "main_elements_as_supplied": "road_curb",
+      "source_start_seconds": 476,
+      "source_end_seconds_exclusive": 486,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 101,
+      "global_frame_end": 120,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F101",
+          "relative_seconds": 0.0,
+          "source_seconds": 476.0,
+          "source_time": "00:07:56.0",
+          "planned_image_name": "VN06_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F102",
+          "relative_seconds": 0.5,
+          "source_seconds": 476.5,
+          "source_time": "00:07:56.5",
+          "planned_image_name": "VN06_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F103",
+          "relative_seconds": 1.0,
+          "source_seconds": 477.0,
+          "source_time": "00:07:57.0",
+          "planned_image_name": "VN06_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F104",
+          "relative_seconds": 1.5,
+          "source_seconds": 477.5,
+          "source_time": "00:07:57.5",
+          "planned_image_name": "VN06_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F105",
+          "relative_seconds": 2.0,
+          "source_seconds": 478.0,
+          "source_time": "00:07:58.0",
+          "planned_image_name": "VN06_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F106",
+          "relative_seconds": 2.5,
+          "source_seconds": 478.5,
+          "source_time": "00:07:58.5",
+          "planned_image_name": "VN06_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F107",
+          "relative_seconds": 3.0,
+          "source_seconds": 479.0,
+          "source_time": "00:07:59.0",
+          "planned_image_name": "VN06_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F108",
+          "relative_seconds": 3.5,
+          "source_seconds": 479.5,
+          "source_time": "00:07:59.5",
+          "planned_image_name": "VN06_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F109",
+          "relative_seconds": 4.0,
+          "source_seconds": 480.0,
+          "source_time": "00:08:00.0",
+          "planned_image_name": "VN06_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F110",
+          "relative_seconds": 4.5,
+          "source_seconds": 480.5,
+          "source_time": "00:08:00.5",
+          "planned_image_name": "VN06_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F111",
+          "relative_seconds": 5.0,
+          "source_seconds": 481.0,
+          "source_time": "00:08:01.0",
+          "planned_image_name": "VN06_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F112",
+          "relative_seconds": 5.5,
+          "source_seconds": 481.5,
+          "source_time": "00:08:01.5",
+          "planned_image_name": "VN06_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F113",
+          "relative_seconds": 6.0,
+          "source_seconds": 482.0,
+          "source_time": "00:08:02.0",
+          "planned_image_name": "VN06_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F114",
+          "relative_seconds": 6.5,
+          "source_seconds": 482.5,
+          "source_time": "00:08:02.5",
+          "planned_image_name": "VN06_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F115",
+          "relative_seconds": 7.0,
+          "source_seconds": 483.0,
+          "source_time": "00:08:03.0",
+          "planned_image_name": "VN06_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F116",
+          "relative_seconds": 7.5,
+          "source_seconds": 483.5,
+          "source_time": "00:08:03.5",
+          "planned_image_name": "VN06_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F117",
+          "relative_seconds": 8.0,
+          "source_seconds": 484.0,
+          "source_time": "00:08:04.0",
+          "planned_image_name": "VN06_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F118",
+          "relative_seconds": 8.5,
+          "source_seconds": 484.5,
+          "source_time": "00:08:04.5",
+          "planned_image_name": "VN06_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F119",
+          "relative_seconds": 9.0,
+          "source_seconds": 485.0,
+          "source_time": "00:08:05.0",
+          "planned_image_name": "VN06_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F120",
+          "relative_seconds": 9.5,
+          "source_seconds": 485.5,
+          "source_time": "00:08:05.5",
+          "planned_image_name": "VN06_f019.jpg"
+        }
+      ]
+    },
+    {
+      "clip_id": "VN07",
+      "source_metadata_id": "clip_083",
+      "owner": "Mai Quang Khải",
+      "github": "twilightzone2914",
+      "alias": "khai",
+      "reviewer": "Nguyễn Gia Huy",
+      "source_url": "https://youtu.be/qJgXIqXMUhc?t=2410",
+      "source_description_as_supplied": "YouTube https://youtu.be/qJgXIqXMUhc?t=2410 | kênh: Vietnam Silent Routes | Hanoi 4K Downtown Drive - Vietnam 🇻🇳",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "day",
+      "main_elements_as_supplied": "traffic_sign",
+      "source_start_seconds": 2410,
+      "source_end_seconds_exclusive": 2420,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 121,
+      "global_frame_end": 140,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F121",
+          "relative_seconds": 0.0,
+          "source_seconds": 2410.0,
+          "source_time": "00:40:10.0",
+          "planned_image_name": "VN07_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F122",
+          "relative_seconds": 0.5,
+          "source_seconds": 2410.5,
+          "source_time": "00:40:10.5",
+          "planned_image_name": "VN07_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F123",
+          "relative_seconds": 1.0,
+          "source_seconds": 2411.0,
+          "source_time": "00:40:11.0",
+          "planned_image_name": "VN07_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F124",
+          "relative_seconds": 1.5,
+          "source_seconds": 2411.5,
+          "source_time": "00:40:11.5",
+          "planned_image_name": "VN07_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F125",
+          "relative_seconds": 2.0,
+          "source_seconds": 2412.0,
+          "source_time": "00:40:12.0",
+          "planned_image_name": "VN07_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F126",
+          "relative_seconds": 2.5,
+          "source_seconds": 2412.5,
+          "source_time": "00:40:12.5",
+          "planned_image_name": "VN07_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F127",
+          "relative_seconds": 3.0,
+          "source_seconds": 2413.0,
+          "source_time": "00:40:13.0",
+          "planned_image_name": "VN07_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F128",
+          "relative_seconds": 3.5,
+          "source_seconds": 2413.5,
+          "source_time": "00:40:13.5",
+          "planned_image_name": "VN07_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F129",
+          "relative_seconds": 4.0,
+          "source_seconds": 2414.0,
+          "source_time": "00:40:14.0",
+          "planned_image_name": "VN07_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F130",
+          "relative_seconds": 4.5,
+          "source_seconds": 2414.5,
+          "source_time": "00:40:14.5",
+          "planned_image_name": "VN07_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F131",
+          "relative_seconds": 5.0,
+          "source_seconds": 2415.0,
+          "source_time": "00:40:15.0",
+          "planned_image_name": "VN07_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F132",
+          "relative_seconds": 5.5,
+          "source_seconds": 2415.5,
+          "source_time": "00:40:15.5",
+          "planned_image_name": "VN07_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F133",
+          "relative_seconds": 6.0,
+          "source_seconds": 2416.0,
+          "source_time": "00:40:16.0",
+          "planned_image_name": "VN07_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F134",
+          "relative_seconds": 6.5,
+          "source_seconds": 2416.5,
+          "source_time": "00:40:16.5",
+          "planned_image_name": "VN07_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F135",
+          "relative_seconds": 7.0,
+          "source_seconds": 2417.0,
+          "source_time": "00:40:17.0",
+          "planned_image_name": "VN07_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F136",
+          "relative_seconds": 7.5,
+          "source_seconds": 2417.5,
+          "source_time": "00:40:17.5",
+          "planned_image_name": "VN07_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F137",
+          "relative_seconds": 8.0,
+          "source_seconds": 2418.0,
+          "source_time": "00:40:18.0",
+          "planned_image_name": "VN07_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F138",
+          "relative_seconds": 8.5,
+          "source_seconds": 2418.5,
+          "source_time": "00:40:18.5",
+          "planned_image_name": "VN07_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F139",
+          "relative_seconds": 9.0,
+          "source_seconds": 2419.0,
+          "source_time": "00:40:19.0",
+          "planned_image_name": "VN07_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F140",
+          "relative_seconds": 9.5,
+          "source_seconds": 2419.5,
+          "source_time": "00:40:19.5",
+          "planned_image_name": "VN07_f019.jpg"
+        }
+      ]
+    },
+    {
+      "clip_id": "VN08",
+      "source_metadata_id": "clip_086",
+      "owner": "Mai Quang Khải",
+      "github": "twilightzone2914",
+      "alias": "khai",
+      "reviewer": "Nguyễn Gia Huy",
+      "source_url": "https://youtu.be/ESAeLT-WZdY?t=2264",
+      "source_description_as_supplied": "YouTube https://youtu.be/ESAeLT-WZdY?t=2264 | kênh: Vietnam Silent Routes | 🇻🇳 Hanoi 4K - Night Drive - Vietnam Driving Tour",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "night",
+      "main_elements_as_supplied": "lane",
+      "source_start_seconds": 2264,
+      "source_end_seconds_exclusive": 2274,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 141,
+      "global_frame_end": 160,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F141",
+          "relative_seconds": 0.0,
+          "source_seconds": 2264.0,
+          "source_time": "00:37:44.0",
+          "planned_image_name": "VN08_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F142",
+          "relative_seconds": 0.5,
+          "source_seconds": 2264.5,
+          "source_time": "00:37:44.5",
+          "planned_image_name": "VN08_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F143",
+          "relative_seconds": 1.0,
+          "source_seconds": 2265.0,
+          "source_time": "00:37:45.0",
+          "planned_image_name": "VN08_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F144",
+          "relative_seconds": 1.5,
+          "source_seconds": 2265.5,
+          "source_time": "00:37:45.5",
+          "planned_image_name": "VN08_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F145",
+          "relative_seconds": 2.0,
+          "source_seconds": 2266.0,
+          "source_time": "00:37:46.0",
+          "planned_image_name": "VN08_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F146",
+          "relative_seconds": 2.5,
+          "source_seconds": 2266.5,
+          "source_time": "00:37:46.5",
+          "planned_image_name": "VN08_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F147",
+          "relative_seconds": 3.0,
+          "source_seconds": 2267.0,
+          "source_time": "00:37:47.0",
+          "planned_image_name": "VN08_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F148",
+          "relative_seconds": 3.5,
+          "source_seconds": 2267.5,
+          "source_time": "00:37:47.5",
+          "planned_image_name": "VN08_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F149",
+          "relative_seconds": 4.0,
+          "source_seconds": 2268.0,
+          "source_time": "00:37:48.0",
+          "planned_image_name": "VN08_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F150",
+          "relative_seconds": 4.5,
+          "source_seconds": 2268.5,
+          "source_time": "00:37:48.5",
+          "planned_image_name": "VN08_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F151",
+          "relative_seconds": 5.0,
+          "source_seconds": 2269.0,
+          "source_time": "00:37:49.0",
+          "planned_image_name": "VN08_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F152",
+          "relative_seconds": 5.5,
+          "source_seconds": 2269.5,
+          "source_time": "00:37:49.5",
+          "planned_image_name": "VN08_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F153",
+          "relative_seconds": 6.0,
+          "source_seconds": 2270.0,
+          "source_time": "00:37:50.0",
+          "planned_image_name": "VN08_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F154",
+          "relative_seconds": 6.5,
+          "source_seconds": 2270.5,
+          "source_time": "00:37:50.5",
+          "planned_image_name": "VN08_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F155",
+          "relative_seconds": 7.0,
+          "source_seconds": 2271.0,
+          "source_time": "00:37:51.0",
+          "planned_image_name": "VN08_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F156",
+          "relative_seconds": 7.5,
+          "source_seconds": 2271.5,
+          "source_time": "00:37:51.5",
+          "planned_image_name": "VN08_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F157",
+          "relative_seconds": 8.0,
+          "source_seconds": 2272.0,
+          "source_time": "00:37:52.0",
+          "planned_image_name": "VN08_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F158",
+          "relative_seconds": 8.5,
+          "source_seconds": 2272.5,
+          "source_time": "00:37:52.5",
+          "planned_image_name": "VN08_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F159",
+          "relative_seconds": 9.0,
+          "source_seconds": 2273.0,
+          "source_time": "00:37:53.0",
+          "planned_image_name": "VN08_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F160",
+          "relative_seconds": 9.5,
+          "source_seconds": 2273.5,
+          "source_time": "00:37:53.5",
+          "planned_image_name": "VN08_f019.jpg"
+        }
+      ]
+    },
+    {
+      "clip_id": "VN09",
+      "source_metadata_id": "clip_024",
+      "owner": "Nguyễn Gia Huy",
+      "github": "VamosHuiJia",
+      "alias": "huy",
+      "reviewer": "Nguyễn Quốc Khánh",
+      "source_url": "https://youtu.be/_z6S_QwVaqw?t=679",
+      "source_description_as_supplied": "YouTube https://youtu.be/_z6S_QwVaqw?t=679 | kênh: Cao Duy Phong | Trải nghiệm 🚘 Không nắng gắt, một buổi sáng lái xe thật thư thái ở Sài Gòn 🌿",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "day",
+      "main_elements_as_supplied": "road_curb",
+      "source_start_seconds": 679,
+      "source_end_seconds_exclusive": 689,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 161,
+      "global_frame_end": 180,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F161",
+          "relative_seconds": 0.0,
+          "source_seconds": 679.0,
+          "source_time": "00:11:19.0",
+          "planned_image_name": "VN09_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F162",
+          "relative_seconds": 0.5,
+          "source_seconds": 679.5,
+          "source_time": "00:11:19.5",
+          "planned_image_name": "VN09_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F163",
+          "relative_seconds": 1.0,
+          "source_seconds": 680.0,
+          "source_time": "00:11:20.0",
+          "planned_image_name": "VN09_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F164",
+          "relative_seconds": 1.5,
+          "source_seconds": 680.5,
+          "source_time": "00:11:20.5",
+          "planned_image_name": "VN09_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F165",
+          "relative_seconds": 2.0,
+          "source_seconds": 681.0,
+          "source_time": "00:11:21.0",
+          "planned_image_name": "VN09_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F166",
+          "relative_seconds": 2.5,
+          "source_seconds": 681.5,
+          "source_time": "00:11:21.5",
+          "planned_image_name": "VN09_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F167",
+          "relative_seconds": 3.0,
+          "source_seconds": 682.0,
+          "source_time": "00:11:22.0",
+          "planned_image_name": "VN09_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F168",
+          "relative_seconds": 3.5,
+          "source_seconds": 682.5,
+          "source_time": "00:11:22.5",
+          "planned_image_name": "VN09_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F169",
+          "relative_seconds": 4.0,
+          "source_seconds": 683.0,
+          "source_time": "00:11:23.0",
+          "planned_image_name": "VN09_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F170",
+          "relative_seconds": 4.5,
+          "source_seconds": 683.5,
+          "source_time": "00:11:23.5",
+          "planned_image_name": "VN09_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F171",
+          "relative_seconds": 5.0,
+          "source_seconds": 684.0,
+          "source_time": "00:11:24.0",
+          "planned_image_name": "VN09_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F172",
+          "relative_seconds": 5.5,
+          "source_seconds": 684.5,
+          "source_time": "00:11:24.5",
+          "planned_image_name": "VN09_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F173",
+          "relative_seconds": 6.0,
+          "source_seconds": 685.0,
+          "source_time": "00:11:25.0",
+          "planned_image_name": "VN09_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F174",
+          "relative_seconds": 6.5,
+          "source_seconds": 685.5,
+          "source_time": "00:11:25.5",
+          "planned_image_name": "VN09_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F175",
+          "relative_seconds": 7.0,
+          "source_seconds": 686.0,
+          "source_time": "00:11:26.0",
+          "planned_image_name": "VN09_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F176",
+          "relative_seconds": 7.5,
+          "source_seconds": 686.5,
+          "source_time": "00:11:26.5",
+          "planned_image_name": "VN09_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F177",
+          "relative_seconds": 8.0,
+          "source_seconds": 687.0,
+          "source_time": "00:11:27.0",
+          "planned_image_name": "VN09_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F178",
+          "relative_seconds": 8.5,
+          "source_seconds": 687.5,
+          "source_time": "00:11:27.5",
+          "planned_image_name": "VN09_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F179",
+          "relative_seconds": 9.0,
+          "source_seconds": 688.0,
+          "source_time": "00:11:28.0",
+          "planned_image_name": "VN09_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F180",
+          "relative_seconds": 9.5,
+          "source_seconds": 688.5,
+          "source_time": "00:11:28.5",
+          "planned_image_name": "VN09_f019.jpg"
+        }
+      ]
+    },
+    {
+      "clip_id": "VN10",
+      "source_metadata_id": "clip_233",
+      "owner": "Nguyễn Gia Huy",
+      "github": "VamosHuiJia",
+      "alias": "huy",
+      "reviewer": "Nguyễn Quốc Khánh",
+      "source_url": "https://youtu.be/4CFpQ8JSOAk?t=332",
+      "source_description_as_supplied": "YouTube https://youtu.be/4CFpQ8JSOAk?t=332 | kênh: Cao Duy Phong | 🌧️ Sài Gòn Trời Âm U | Lái Xe Từ Tân Sơn Nhất Đến Nút Giao An Phú",
+      "licence_as_supplied": "CC BY 3.0 (YouTube Creative Commons)",
+      "day_night_as_supplied": "day",
+      "main_elements_as_supplied": "crosswalk",
+      "source_start_seconds": 332,
+      "source_end_seconds_exclusive": 342,
+      "duration_seconds": 10,
+      "sampling_fps": 2,
+      "planned_frame_count": 20,
+      "global_frame_start": 181,
+      "global_frame_end": 200,
+      "collection_status": "not_collected",
+      "privacy_review_status": "not_reviewed",
+      "frames": [
+        {
+          "sample_index": 0,
+          "global_frame_id": "F181",
+          "relative_seconds": 0.0,
+          "source_seconds": 332.0,
+          "source_time": "00:05:32.0",
+          "planned_image_name": "VN10_f000.jpg"
+        },
+        {
+          "sample_index": 1,
+          "global_frame_id": "F182",
+          "relative_seconds": 0.5,
+          "source_seconds": 332.5,
+          "source_time": "00:05:32.5",
+          "planned_image_name": "VN10_f001.jpg"
+        },
+        {
+          "sample_index": 2,
+          "global_frame_id": "F183",
+          "relative_seconds": 1.0,
+          "source_seconds": 333.0,
+          "source_time": "00:05:33.0",
+          "planned_image_name": "VN10_f002.jpg"
+        },
+        {
+          "sample_index": 3,
+          "global_frame_id": "F184",
+          "relative_seconds": 1.5,
+          "source_seconds": 333.5,
+          "source_time": "00:05:33.5",
+          "planned_image_name": "VN10_f003.jpg"
+        },
+        {
+          "sample_index": 4,
+          "global_frame_id": "F185",
+          "relative_seconds": 2.0,
+          "source_seconds": 334.0,
+          "source_time": "00:05:34.0",
+          "planned_image_name": "VN10_f004.jpg"
+        },
+        {
+          "sample_index": 5,
+          "global_frame_id": "F186",
+          "relative_seconds": 2.5,
+          "source_seconds": 334.5,
+          "source_time": "00:05:34.5",
+          "planned_image_name": "VN10_f005.jpg"
+        },
+        {
+          "sample_index": 6,
+          "global_frame_id": "F187",
+          "relative_seconds": 3.0,
+          "source_seconds": 335.0,
+          "source_time": "00:05:35.0",
+          "planned_image_name": "VN10_f006.jpg"
+        },
+        {
+          "sample_index": 7,
+          "global_frame_id": "F188",
+          "relative_seconds": 3.5,
+          "source_seconds": 335.5,
+          "source_time": "00:05:35.5",
+          "planned_image_name": "VN10_f007.jpg"
+        },
+        {
+          "sample_index": 8,
+          "global_frame_id": "F189",
+          "relative_seconds": 4.0,
+          "source_seconds": 336.0,
+          "source_time": "00:05:36.0",
+          "planned_image_name": "VN10_f008.jpg"
+        },
+        {
+          "sample_index": 9,
+          "global_frame_id": "F190",
+          "relative_seconds": 4.5,
+          "source_seconds": 336.5,
+          "source_time": "00:05:36.5",
+          "planned_image_name": "VN10_f009.jpg"
+        },
+        {
+          "sample_index": 10,
+          "global_frame_id": "F191",
+          "relative_seconds": 5.0,
+          "source_seconds": 337.0,
+          "source_time": "00:05:37.0",
+          "planned_image_name": "VN10_f010.jpg"
+        },
+        {
+          "sample_index": 11,
+          "global_frame_id": "F192",
+          "relative_seconds": 5.5,
+          "source_seconds": 337.5,
+          "source_time": "00:05:37.5",
+          "planned_image_name": "VN10_f011.jpg"
+        },
+        {
+          "sample_index": 12,
+          "global_frame_id": "F193",
+          "relative_seconds": 6.0,
+          "source_seconds": 338.0,
+          "source_time": "00:05:38.0",
+          "planned_image_name": "VN10_f012.jpg"
+        },
+        {
+          "sample_index": 13,
+          "global_frame_id": "F194",
+          "relative_seconds": 6.5,
+          "source_seconds": 338.5,
+          "source_time": "00:05:38.5",
+          "planned_image_name": "VN10_f013.jpg"
+        },
+        {
+          "sample_index": 14,
+          "global_frame_id": "F195",
+          "relative_seconds": 7.0,
+          "source_seconds": 339.0,
+          "source_time": "00:05:39.0",
+          "planned_image_name": "VN10_f014.jpg"
+        },
+        {
+          "sample_index": 15,
+          "global_frame_id": "F196",
+          "relative_seconds": 7.5,
+          "source_seconds": 339.5,
+          "source_time": "00:05:39.5",
+          "planned_image_name": "VN10_f015.jpg"
+        },
+        {
+          "sample_index": 16,
+          "global_frame_id": "F197",
+          "relative_seconds": 8.0,
+          "source_seconds": 340.0,
+          "source_time": "00:05:40.0",
+          "planned_image_name": "VN10_f016.jpg"
+        },
+        {
+          "sample_index": 17,
+          "global_frame_id": "F198",
+          "relative_seconds": 8.5,
+          "source_seconds": 340.5,
+          "source_time": "00:05:40.5",
+          "planned_image_name": "VN10_f017.jpg"
+        },
+        {
+          "sample_index": 18,
+          "global_frame_id": "F199",
+          "relative_seconds": 9.0,
+          "source_seconds": 341.0,
+          "source_time": "00:05:41.0",
+          "planned_image_name": "VN10_f018.jpg"
+        },
+        {
+          "sample_index": 19,
+          "global_frame_id": "F200",
+          "relative_seconds": 9.5,
+          "source_seconds": 341.5,
+          "source_time": "00:05:41.5",
+          "planned_image_name": "VN10_f019.jpg"
+        }
+      ]
+    }
+  ]
+}
