@@ -30,7 +30,7 @@
 ## 3. Vùng không gán (Non-annotation zones)
 
 - **Thân xe & kính lái:** nắp capo, mặt táp-lô, mép cần gạt và phản chiếu kính lái ở cạnh dưới khung hình (`VN01_f000–f019`, `VN03`, `VN09`, `VN10`); dải cầu vồng phân cực trên kính lái (`VN03`).
-- **Chữ/dấu chèn trên ảnh:** logo watermark (`Watermarkly` góc dưới phải `VN03`), thông tin ngày giờ, tốc độ, tọa độ GPS nếu xuất hiện trên ảnh.
+- **Chữ/dấu chèn trên ảnh:** logo/watermark công cụ, thông tin ngày giờ, tốc độ, tọa độ GPS (nếu xuất hiện trên ảnh).
 - **Đối tượng cấm & nhiễu đô thị:** mọi xe cơ giới/thô sơ, người đi bộ, xe máy đỗ sát lề (`VN01, 06, 07`), biển quảng cáo/cửa hàng (`SammiShop`, `mialala`, `WinMart+`), biển in trên thùng xe và bóng phản chiếu trên mặt đường đêm (`VN02, VN08`).
 
 ## 4. Ca chưa rõ cần theo dõi (đã ghi vào `submission/edge_cases.csv`)
