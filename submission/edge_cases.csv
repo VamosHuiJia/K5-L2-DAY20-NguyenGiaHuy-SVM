@@ -1,0 +1,7 @@
+ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-01,VN07,f008-f010,Biển tròn xanh quay mặt lưng trên cột sọc đỏ-trắng bên trái (Road v2.0 bỏ thuộc tính facing),A: Bỏ qua biển quay lưng | B: Gán traffic_sign với group=other,B,R-SIGN-01,,open
+EC-02,VN02,f000-f019,Ngã tư đêm có cả cụm đèn luồng chính lẫn cụm đèn hướng cắt ngang/đi bộ ở rìa phải,A: Chỉ gán cụm đèn luồng chính hướng về xe | B: Gán mọi cụm đèn cao >= 8 px kể cả hướng ngang,B,R-LIGHT-01,,open
+EC-03,VN05,f002-f013,Xe buýt đỏ che khuất hoàn toàn vạch L1 và dải phân cách road_curb bên trái trong 12 frame liên tiếp (> 3 frame),A: Kết thúc track (outside=1) và mở track mới tại f014 | B: Giữ cùng track_id và bật occluded=1 suốt 12 frame,B,R-TRK-02,,open
+EC-04,VN08,f007-f014,Lóa đèn pha ô tô ngược chiều trên mặt đường đêm làm mất dấu vạch vàng tim đường,A: Bật occluded=1 và nối polyline theo hướng cũ | B: Ngắt track khi vạch không còn nhìn thấy rõ,C,R-TRK-02,,open
+EC-05,VN09,f004-f008,Biển cấm dừng đỗ gắn liền tấm biển phụ khung giờ 6:00-22:00 ngay phía dưới,A: Tách 2 hộp riêng (prohibitory + supplementary) theo Day 11 | B: Gộp 1 hộp chung prohibitory,B,R-SIGN-01,,open
+EC-06,VN06,f000-f019,Xe tải thùng và xe máy dày đặc chắn giữa lòng đường hẹp không vạch kẻ,A: Vẽ drivable kiểu modal (chỉ phần mặt đường nhìn thấy quanh thân xe) | B: Vẽ drivable kiểu amodal (trùm qua gầm/phần bị xe che),B,R-TRK-02,,open
