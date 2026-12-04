@@ -1,18 +1,18 @@
 # Guideline v0 · Nhóm N15 · Road v2.0 · Ngày 2026-12-04
 
-> **Phạm vi:** Tối đa 1 trang (`submission/guideline_v0.pdf`). Chỉ gán **5 lớp phần tử đường** dưới đây cho cả hai vòng (v0 & v1) trên bộ dữ liệu 10 clip × 20 frame (đã kiểm contact sheet **9/10 clip**; `VN04` đang chờ cập nhật). **Tuyệt đối không gán** xe cộ, người đi bộ, xe đạp (`car`, `motorbike`, `truck`, `bus`, `person`, `bicycle`, `rider`).
+> **Phạm vi:** Tối đa 1 trang (`submission/guideline_v0.pdf`). Chỉ gán **5 lớp phần tử đường** dưới đây cho cả hai vòng (v0 & v1) trên trọn bộ **10 clip × 20 frame** (đã rà soát contact sheet **10/10 clip**: `VN01`–`VN10`). **Tuyệt đối không gán** xe cộ, người đi bộ, xe đạp (`car`, `motorbike`, `truck`, `bus`, `person`, `bicycle`, `rider`).
 
-## 1. Năm lớp cốt lõi (Road v2.0) và lý do chọn theo dữ liệu thực tế (9/10 clip)
+## 1. Năm lớp cốt lõi (Road v2.0) và lý do chọn theo dữ liệu thực tế (10/10 clip)
 
-| Lớp | Kiểu CVAT | Thuộc tính bắt buộc | Tần suất & lý do chọn trên 9 contact sheet đã có |
+| Lớp | Kiểu CVAT | Thuộc tính bắt buộc | Tần suất & lý do chọn trên 10 contact sheet (`VN01`–`VN10`) |
 |---|---|---|---|
-| `drivable` | `polygon` | `area_type`: `direct`, `alternative` | **9/9 clip (100%)** — mọi clip (kể cả phố hẹp không vạch `VN03`, `VN06`) đều cần phân tách mặt đường xe chạy được. |
-| `road_curb` | `polyline` | *(không có)* | **9/9 clip (100%)** — ranh giới đường duy nhất trên đường hẹp/hẻm không vạch kẻ (`VN03`, `VN06`, `VN07`). |
-| `lane` | `polyline` | `position` (`L1/R1/L2/R2/other`), `style` (`solid/dashed`), `color` (`white/yellow/other`), `kind` (`single/double`) | **7/9 clip (78%)** (`VN01, 02, 05, 07, 08, 09, 10`) — cung cấp `lane.style` và `lane.color` cho đo Cohen's kappa / Krippendorff α. |
-| `traffic_sign` | `rectangle` | `group` (`prohibitory`, `mandatory`, `warning`, `information`, `supplementary`, `other`) | **6/9 clip (67%)** (`VN02, 05, 07, 08, 09, 10`) — đặc thù QCVN 41:2024/BGTVT (biển cấm + biển phụ `VN09_f006–f008`); đo kappa/α `traffic_sign.group`. |
-| `traffic_light` | `rectangle` | **`color`** *(mutable)*: `red/yellow/green/off/unknown`; `type`: `vehicle/pedestrian/beacon` | **2/9 clip (22%)** nhưng xuất hiện dày đặc trên **20/20 frame** của `VN02` (ngã tư đêm, đề xuất overlap clip #1) + `VN09_f017–f019` — lớp duy nhất có thuộc tính biến thiên (`color`) để đo flicker `QCV-22` và kappa `traffic_light.color`. |
+| `drivable` | `polygon` | `area_type`: `direct`, `alternative` | **10/10 clip (100%)** — mọi clip (kể cả phố hẹp không vạch `VN03`, `VN06`) đều cần phân tách mặt đường xe chạy được. |
+| `road_curb` | `polyline` | *(không có)* | **10/10 clip (100%)** — ranh giới đường duy nhất trên đường hẹp không vạch kẻ (`VN03`, `VN06`, `VN07`) và đoạn cua giao lộ (`VN04`). |
+| `lane` | `polyline` | `position` (`L1/R1/L2/R2/other`), `style` (`solid/dashed`), `color` (`white/yellow/other`), `kind` (`single/double`) | **8/10 clip (80%)** (`VN01, 02, 04, 05, 07, 08, 09, 10`) — gồm cả vạch liền mép đường (`VN04`) và vạch đứt/vàng; cung cấp `lane.style` và `lane.color` cho Cohen's kappa / Krippendorff α. |
+| `traffic_sign` | `rectangle` | `group` (`prohibitory`, `mandatory`, `warning`, `information`, `supplementary`, `other`) | **7/10 clip (70%)** (`VN02, 04, 05, 07, 08, 09, 10`) — đặc thù QCVN 41:2024/BGTVT (biển cấm + biển phụ `VN09_f006–f008`); đo kappa/α `traffic_sign.group`. |
+| `traffic_light` | `rectangle` | **`color`** *(mutable)*: `red/yellow/green/off/unknown`; `type`: `vehicle/pedestrian/beacon` | **2/10 clip (20%)** nhưng xuất hiện dày đặc trên **20/20 frame** của `VN02` (ngã tư đêm, đề xuất overlap clip #1) + `VN09_f017–f019` — lớp duy nhất có thuộc tính biến thiên (`color`) để đo flicker `QCV-22` và kappa `traffic_light.color`. |
 
-*Ngoài phạm vi v0 (không gán trong cả hai vòng):* `crosswalk` (3/9 clip: `VN02, VN05, VN07`), `stop_line` (1/9 clip: `VN02`), `road_arrow`, `road_text`. **Đề xuất 2 overlap clip:** `VN02` (đêm, ngã tư nhiều đèn/biển/xe cắt ngang) và `VN07` (ngày, phố cổ nhiều biển báo/vạch mờ/vật che).
+*Ngoài phạm vi v0 (không gán trong cả hai vòng):* `crosswalk` (3/10 clip: `VN02, VN05, VN07`), `stop_line` (1/10 clip: `VN02`), `road_arrow`, `road_text`. **Đề xuất 2 overlap clip:** `VN02` (đêm, ngã tư nhiều đèn/biển/xe cắt ngang) và `VN07` (ngày, phố cổ nhiều biển báo/vạch mờ/vật che).
 
 ## 2. Năm quy tắc cốt lõi cho gán nhãn video (Track mode · CVAT for video 1.1)
 
@@ -29,8 +29,8 @@
 
 ## 3. Vùng không gán (Non-annotation zones)
 
-- **Thân xe & kính lái:** nắp capo, mặt táp-lô, mép cần gạt và phản chiếu kính lái ở cạnh dưới khung hình (`VN01_f000–f018`, `VN03`, `VN09`, `VN10`); dải cầu vồng phân cực trên kính lái (`VN03`).
-- **Chữ/dấu chèn trên ảnh:** logo watermark (`Watermarkly` góc dưới phải `VN03`), thông tin ngày giờ, tốc độ, tọa độ GPS (nếu xuất hiện ở `VN04`).
+- **Thân xe & kính lái:** nắp capo, mặt táp-lô, mép cần gạt và phản chiếu kính lái ở cạnh dưới khung hình (`VN01_f000–f019`, `VN03`, `VN09`, `VN10`); dải cầu vồng phân cực trên kính lái (`VN03`).
+- **Chữ/dấu chèn trên ảnh:** logo watermark (`Watermarkly` góc dưới phải `VN03`), thông tin ngày giờ, tốc độ, tọa độ GPS nếu xuất hiện trên ảnh.
 - **Đối tượng cấm & nhiễu đô thị:** mọi xe cơ giới/thô sơ, người đi bộ, xe máy đỗ sát lề (`VN01, 06, 07`), biển quảng cáo/cửa hàng (`SammiShop`, `mialala`, `WinMart+`), biển in trên thùng xe và bóng phản chiếu trên mặt đường đêm (`VN02, VN08`).
 
 ## 4. Ca chưa rõ cần theo dõi (đã ghi vào `submission/edge_cases.csv`)
