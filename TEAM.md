@@ -16,7 +16,7 @@
 
 | **Thành viên** | **Tài khoản GitHub** | **Bí danh XML** | **Vai vòng 1 → vòng 2** | **Phần việc chịu trách nhiệm** |
 | -------------- | -------------------- | --------------- | ----------------------- | ------------------------------ |
-| Nguyễn Quốc Khánh | `kanzh24` | `khanh` | Annotator A → Annotator A, sau đó kiểm chéo | Thu thập VN01/VN02; gán độc lập VN02 + VN07 ở cả 2 vòng, gán riêng VN01/VN10; sau khi lưu v1 kiểm chéo clip riêng của Việt. |
+| Nguyễn Quốc Khánh | `kanzh24` | `khanh` | Annotator A → Annotator A, sau đó kiểm chéo | Thu thập VN01/VN02; gán độc lập VN02 + VN07 ở cả 2 vòng, gán riêng VN01; sau khi lưu v1 kiểm chéo clip riêng của Việt. |
 | Nguyễn Quốc Việt | `nguyenquocviet1002` | `viet` | Annotator B → Annotator B, sau đó kiểm chéo | Thu thập VN03/VN04; gán độc lập VN02 + VN07 ở cả 2 vòng, gán riêng VN03/VN04; tổng hợp nguồn, sau khi lưu v1 kiểm chéo clip riêng của Minh. |
 | Đoàn Quang Minh | `doanquangminh14` | `minh` | Annotator C → Annotator C, sau đó kiểm chéo | Thu thập VN05/VN06; gán độc lập VN02 + VN07 ở cả 2 vòng, gán riêng VN05/VN06; tổng hợp ca khó, sau khi lưu v1 kiểm chéo clip riêng của Khánh. |
 | Mai Quang Khải | `twilightzone2914` | `khai` | Reviewer / QA, Annotator → Reviewer / QA, Annotator | Thu thập VN07/VN08; gán riêng VN08; sau khi có đủ v1 độc lập, phân xử 2 overlap thành team-gold, kiểm clip VN09 và tổng hợp QC ít nhất 60 nhãn clip riêng. |
@@ -67,7 +67,7 @@ Các **mã VNxx, tên người phụ trách cụ thể và cặp VN02/VN07** là
 
 | Thành viên | Gán overlap trước — đủ 40 frame/người | Sau đó gán clip riêng | Tổng frame phải kiểm/gán vòng 1 | XML vòng 1 cần bàn giao |
 |---|---|---|---:|---|
-| **Khánh** (`khanh`) | VN02: `VN02_f000.jpg` → `VN02_f019.jpg`; VN07: `VN07_f000.jpg` → `VN07_f019.jpg` | VN01: `VN01_f000.jpg` → `VN01_f019.jpg`; VN10: `VN10_f000.jpg` → `VN10_f019.jpg` | **80** | `N15_VN02_khanh.xml`, `N15_VN07_khanh.xml`, `N15_VN01_khanh.xml`, `N15_VN10_khanh.xml` |
+| **Khánh** (`khanh`) | VN02: `VN02_f000.jpg` → `VN02_f019.jpg`; VN07: `VN07_f000.jpg` → `VN07_f019.jpg` | VN01: `VN01_f000.jpg` → `VN01_f019.jpg`;  | **60** | `N15_VN02_khanh.xml`, `N15_VN07_khanh.xml`, `N15_VN01_khanh.xml`|
 | **Việt** (`viet`) | VN02: `VN02_f000.jpg` → `VN02_f019.jpg`; VN07: `VN07_f000.jpg` → `VN07_f019.jpg` | VN03: `VN03_f000.jpg` → `VN03_f019.jpg`; VN04: `VN04_f000.jpg` → `VN04_f019.jpg` | **80** | `N15_VN02_viet.xml`, `N15_VN07_viet.xml`, `N15_VN03_viet.xml`, `N15_VN04_viet.xml` |
 | **Minh** (`minh`) | VN02: `VN02_f000.jpg` → `VN02_f019.jpg`; VN07: `VN07_f000.jpg` → `VN07_f019.jpg` | VN05: `VN05_f000.jpg` → `VN05_f019.jpg`; VN06: `VN06_f000.jpg` → `VN06_f019.jpg` | **80** | `N15_VN02_minh.xml`, `N15_VN07_minh.xml`, `N15_VN05_minh.xml`, `N15_VN06_minh.xml` |
 | **Khải** (`khai`) | Không nhận bản overlap độc lập vòng 1; chờ đủ bản để review/phân xử đúng bước | VN08: `VN08_f000.jpg` → `VN08_f019.jpg` | **20** | `N15_VN08_khai.xml` |
