@@ -4,7 +4,7 @@
 - **Kho dữ liệu chung:** [Drive của nhóm — clips, frames và contact sheet](https://drive.google.com/drive/folders/1CVltVVV4pBVxTrL8GH3D4MXzkRJ3Ei2o). Pull GitHub không tải ảnh hoặc task CVAT về máy thành viên.
 - Theo đề `Lab_Day_20.html` Coach cung cấp: **10 video nguồn khác nhau → 10 clip × 4 giây × 5 fps = 200 frame**, rộng 1280 px, giữ tỷ lệ hình.
 - Đã tải từ Drive và kiểm **200 ảnh, 20 ảnh/clip, 200 SHA-256 khác nhau**. Bản thu thập ban đầu của VN03 rộng 1920 px, VN04 rộng 3840 px; bộ chuẩn hóa tại `data/submission_upload/frames/` gồm **200 ảnh 1280×720** đã được tải lên [Drive — submission_upload](https://drive.google.com/drive/folders/12JEG8W6LhlOzCPd5HqT3-8jDNjYbrDD8) ngày **05/12/2026**. Bản tải gốc giữ tại `data/self_collected/frames/`.
-- Lead xác nhận cả 5 thành viên đã che mặt và biển số. Đây là xác nhận của nhóm; chưa phải kết quả kiểm riêng tư chi tiết 200 ảnh. Đối chiếu hồ sơ thu thập và hash cho thấy VN07/VN08 còn dùng bộ 10 s / 2 fps; đã ghi 2 lỗi QCD-27. Chưa đối chiếu timestamp của 8 clip còn lại.
+- Lead xác nhận cả 5 thành viên đã che mặt và biển số. Đây là xác nhận của nhóm; chưa phải kết quả kiểm riêng tư chi tiết 200 ảnh. Đối chiếu hồ sơ thu thập và hash cho thấy VN07/VN08 còn dùng bộ 10 s / 2 fps; đã ghi 4 lỗi QCD-27. Chưa đối chiếu timestamp của 8 clip còn lại.
 - `submission/sources.csv` ghi đủ 10 nguồn; **10/10 nguồn hiện có Creative Commons Attribution** theo metadata YouTube kiểm ngày 04/12/2026. Phiên bản CC BY 3.0 lấy từ CSV Coach. Tên 10 file clip đã đối chiếu trực tiếp trên Drive: VN01–VN08 là `VNxx.mp4`, VN09/VN10 là `VNxx_4s.mp4`. Chưa đo duration/timestamp video Drive; VN07/VN08 có bằng chứng sai nhịp lấy ảnh từ hồ sơ thu thập và 40/40 file trùng hash.
 - **Ngày quay khác ngày đăng:** VN02/VN08 công bố tháng 12/2024; VN05 ghi tháng 8/2025 nhưng mâu thuẫn ngày đăng 13/01/2025, cần xác minh. 7 nguồn khác chưa công bố ngày quay trong mô tả đã đọc; để trống đúng mục 7 “Ngày quay (nếu biết)”. CSV giữ ngày đăng trong `note`, không dùng thay ngày quay. Không tự thêm ngày 01 khi chỉ biết tháng/năm.
 - Dữ liệu ảnh/clip và contact sheet lưu trong **Drive lớp**, không đưa lên GitHub public theo mục 3 “An toàn và quyền riêng tư” của đề. Gói để upload: `data/submission_upload/` gồm `sources.csv`, `contact_sheet.jpg`, `frames/`; Git bỏ qua `data/`. GitHub giữ TEAM.md, sources.csv và các hồ sơ/XML đã làm sạch.
@@ -143,12 +143,12 @@ Giữ cùng 3 bí danh trên 2 overlap đến khi xuất đủ bản v1 để so
 | Nguồn | 10/10 nguồn có metadata CC; tên 10/10 clip đã kiểm trên Drive; ngày quay công bố ở mức tháng/năm cho 3 nguồn, trong đó VN05 có mâu thuẫn đã ghi note. 7 nguồn không biết ngày quay, không tự điền ngày đăng thay thế. |
 | Ảnh và contact sheet | Đã kiểm 200/200 ảnh, đủ 20/clip; bản chuẩn hóa 200 ảnh 1280 × 720 tại `data/submission_upload/frames/`. Đã tải đủ bộ ảnh, contact sheet và sources.csv lên [Drive — submission_upload](https://drive.google.com/drive/folders/12JEG8W6LhlOzCPd5HqT3-8jDNjYbrDD8) ngày 05/12/2026, gồm cả VN03/VN04 chuẩn hóa; Drive báo hoàn tất 213/213 mục. |
 | 4 loại cảnh bắt buộc | Đã xem ảnh đầu/cuối 10 clip (20 ảnh) và contact sheet. Có bằng chứng rõ cho vạch làn VN05 f019 / VN10 f019; không vạch/vạch mờ VN06 f000 / VN07 f000; nhiều biển giao thông VN02 f019 / VN05 f000. Giao lộ có đèn xác nhận rõ ở VN02; **chưa xác nhận được clip thứ 2** đạt tiêu chí này qua mẫu đã xem. Metadata gợi ý traffic_light ở VN01/VN05 không tự chứng minh có giao lộ có đèn. Cần rà đủ chuỗi/Coach xác nhận, không đánh dấu đủ 4 nhóm cảnh hoặc tự đổi clip sau mốc khóa dữ liệu. |
-| Hình học/thời gian và riêng tư | Đã kiểm kích thước, số lượng và hash ảnh. VN07/VN08 có 40/40 ảnh trùng bộ thu thập 10 s / 2 fps, khác yêu cầu 4 s / 5 fps; đã ghi 2 lỗi QCD-27 mức nhẹ. Chưa đối chiếu timestamp 8 clip còn lại hoặc kiểm riêng tư chi tiết 200 ảnh; không coi 200 file khác hash là bằng chứng 200 thời điểm đúng 5 fps. |
+| Hình học/thời gian và riêng tư | Đã kiểm kích thước, số lượng và hash ảnh. VN07/VN08 có 40/40 ảnh trùng bộ thu thập 10 s / 2 fps, khác yêu cầu 4 s / 5 fps; đã ghi 4 lỗi QCD-27 mức nhẹ. Chưa đối chiếu timestamp 8 clip còn lại hoặc kiểm riêng tư chi tiết 200 ảnh; không coi 200 file khác hash là bằng chứng 200 thời điểm đúng 5 fps. |
 | Task 1/2 | Đã có guideline v0 PDF, prelabel_report và 2 XML VN08. Edge log hiện có 10 dòng; chưa coi các ca gợi ý là 3 đối tượng missed đã được chứng minh. Báo cáo VN08 có mẫu 10 track đầu (5 giữ / 1 sửa / 4 xóa) và kết quả review cả 37 track. |
-| Task 3 / export | Kiểm kê 05/12/2026: có 13 XML v0 (đủ 6 overlap) và đủ 16/16 XML v1, gồm 8 riêng + 6 overlap + 2 team-gold. V1 của Việt giữ nhãn v0; VN03/VN04 đã chuyển tọa độ sang 1280×720, chưa tính là đã sửa lỗi hình học. |
-| Task 4 / IAA | Đã đo đủ 3 người trên cả 2 overlap, 6 phép so cặp mỗi vòng. F1 trung bình 0,507 → 0,569; ID switch/100 track-frame 3,465 → 0,920. Bảng chi tiết F1 theo lớp, kappa, alpha/CI, ID switch và flicker nằm trong submission/iaa_report.md. |
+| Task 3 / export | Kiểm kê 05/12/2026: có 13 XML v0 (đủ 6 overlap) và đủ 16/16 XML v1, gồm 8 riêng + 6 overlap + 2 team-gold. Đã hợp nhất 4 XML mới của Việt từ main; VN03/VN04 có sửa nhãn, VN07 sửa hộp biển. Mẫu QC đã được kiểm lại theo đúng ID mới. |
+| Task 4 / IAA | Đã đo đủ 3 người trên cả 2 overlap, 6 phép so cặp mỗi vòng. F1 trung bình 0,507 → 0,600; ID switch/100 track-frame 3,465 → 0,886. Bảng chi tiết F1 theo lớp, kappa, alpha/CI, ID switch và flicker nằm trong submission/iaa_report.md. |
 | Task 5 / quy tắc | Có guideline v1, changelog, 10 edge case và 4 CR. Theo báo cáo tiến độ, Coach cho bỏ bước gửi form; nhóm lưu 4 CR trong CSV. Chưa có phản hồi duyệt trong hồ sơ, nên giữ nguyên 5 quy tắc v0 và ghi “Chưa áp dụng thay đổi”. |
-| Task 6 / QA | Đã có qc2_sheet.csv, gold_report.md và decision.md. Mẫu trực quan 64 nhãn trên đủ 8 clip riêng: 6 nặng, 10 chính (15,63%), 0 nhẹ; thêm 21 dòng kiểm QCD-25…27, trong đó 2 lỗi dữ liệu mức nhẹ về nhịp VN07/VN08; tách khỏi mẫu số nhãn. Quyết định ↻ Rework do lỗi nặng và tỷ lệ chính >5%. |
+| Task 6 / QA | Đã có qc2_sheet.csv, gold_report.md và decision.md. Mẫu trực quan 64 nhãn trên đủ 8 clip riêng: 6 nặng, 10 chính (14,06%), 0 nhẹ; thêm 21 dòng kiểm QCD-25…27, trong đó 4 lỗi dữ liệu mức nhẹ về nhịp VN07/VN08; tách khỏi mẫu số nhãn. Quyết định ↻ Rework do tỷ lệ lỗi chính 14,06% >5%. |
 | Task 7 / trình bày | Đã có present.pdf đúng 5 slide, dùng IAA đủ 3 người và kết quả QC thực tế; đã có exit_ticket_retro.md giữ các câu hỏi mẫu và bổ sung 3 câu retro trong đề Coach. Phần trắc nghiệm cá nhân vẫn theo form lớp. |
 
 Phân công label cuối nằm ở mục 4; VN10 chuyển từ Khánh sang Huy theo điều chỉnh của nhóm. Chưa tuyên bố **toàn bộ bài lab** đã đủ chỉ vì sources.csv/TEAM.md đã điền; các kết quả gán nhãn, đo đồng thuận, CR và QC vẫn phải thực hiện theo trình tự trên.
@@ -159,7 +159,7 @@ Không tự điền số đồng thuận/QC, ký duyệt CR hoặc coi bản mod
 
 | Thành viên | Phần việc chịu trách nhiệm | Bằng chứng và đầu ra |
 |---|---|---|
-| Nguyễn Quốc Việt | Sửa lane không tồn tại và drivable/curb lệch trên VN03/VN04. | 16 nhãn mẫu của 2 clip có 6 lỗi nặng và 10 lỗi chính; sửa trên đúng ảnh chuẩn rồi xuất lại 2 XML v1. |
+| Nguyễn Quốc Việt | Sửa lane không tồn tại và drivable/curb lệch trên VN03/VN04. | 16 nhãn mẫu của 2 clip có 0 lỗi nặng và 9 lỗi chính; sửa trên đúng ảnh chuẩn rồi xuất lại 2 XML v1. |
 | Nguyễn Quốc Khánh | Kiểm chéo VN03/VN04 sau sửa. | Đối chiếu các clip/frame/track_id đã ghi trong qc2_sheet.csv; ghi lại mẫu mới, không xóa dấu vết kết quả cũ. |
 | Đoàn Quang Minh | Kiểm chéo VN01 và đối chiếu các vạch khó trên 2 overlap. | Bảng IAA theo lớp; lane.style VN02 Khánh–Minh có kappa 0,000. |
 | Mai Quang Khải | Phối hợp Huy trích lại VN07/VN08 đúng 4 s / 5 fps, tổng hợp QC và quản lý 2 team-gold. | Tính lại Gold/QC; chỉ chuyển quyết định khi không còn lỗi nặng và tỷ lệ chính đạt ngưỡng. |
@@ -195,3 +195,9 @@ Gói Drive đã tải trước khi phát hiện lỗi này. `sources.csv` trong 
 | Exit ticket và retro | exit_ticket_retro.md | Giữ các câu hỏi mẫu và 3 câu retro của Coach; trắc nghiệm cá nhân nộp qua form lớp. |
 
 Đủ các loại tệp tổng hợp trong repo để nộp kết quả hiện có. Các lỗi nhãn, quy cách dữ liệu và CR chưa duyệt vẫn được ghi đúng trạng thái, nên chưa thể coi bộ nhãn đạt Release.
+
+### Cập nhật sau hợp nhất main ngày 05/12/2026
+
+Đã nhận 4 XML v1 mới của Việt và ghi chú thu thập của Minh. IAA tính lại đủ 3 người: F1 trung bình 0,507 → 0,600; ID switch/100 track-frame 3,465 → 0,886. Mẫu QC VN03/VN04 đã kiểm lại theo ID mới; tổng 64 nhãn hiện có 0 lỗi nặng, 9 lỗi chính (14,06%), 0 lỗi nhẹ. Quyết định vẫn ↻ Rework vì tỷ lệ lỗi chính >5%. Điểm F1 tham khảo so team-gold là 8,73/13.
+
+Ghi chú của Minh xác nhận VN05/VN06 cũng dùng 10 s / 2 fps; cùng VN07/VN08 có 4 lỗi QCD-27 nhẹ, đếm riêng khỏi mẫu nhãn. Kết quả trước khi nhận XML mới được giữ trong lịch sử Git; khi có khác biệt, dùng bảng QC và báo cáo mới nhất.

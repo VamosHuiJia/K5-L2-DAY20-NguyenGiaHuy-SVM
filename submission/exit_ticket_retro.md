@@ -14,13 +14,13 @@
 
 3. Nhóm quyết định Release, Hold hay Rework? Dẫn cỡ mẫu và số liệu QC giải thích quyết định.
 
-   ↻ Rework. Mẫu 64 nhãn có 6 lỗi nặng và 10 lỗi chính, tương ứng 15,63% lỗi chính. Em phụ trách kiểm chéo phần sửa VN03/VN04.
+   ↻ Rework. Mẫu 64 nhãn có 0 lỗi nặng và 9 lỗi chính, tương ứng 14,06% lỗi chính. Em phụ trách kiểm chéo phần sửa VN03/VN04.
 
 ### Nguyễn Quốc Việt — `nguyenquocviet1002`
 
 1. Chỉ số đồng thuận nào thay đổi rõ nhất từ v0 sang v1? Ghi cả hai giá trị.
 
-   F1 trung bình của 6 phép so cặp tăng từ 0,507 lên 0,569. Hai bản overlap v1 của em giữ nhãn v0, nên không thể coi mức tăng chung là kết quả sửa nhãn của cả 3 người.
+   F1 trung bình của 6 phép so cặp tăng từ 0,507 lên 0,600. Bản VN02 v1 của em giữ nhãn, bản VN07 mới có sửa vị trí hộp biển. Kết quả đã được tính lại từ XML sau hợp nhất main.
 
 2. Quy tắc hoặc ca biên nào khó xử lý nhất? Ghi Rule ID hoặc CR ID và một clip/frame minh họa.
 
@@ -28,7 +28,7 @@
 
 3. Nhóm quyết định Release, Hold hay Rework? Dẫn cỡ mẫu và số liệu QC giải thích quyết định.
 
-   ↻ Rework vì 6/64 nhãn có lỗi nặng. Phần VN03/VN04 của em mới được chuẩn hóa tọa độ, vẫn cần sửa vạch không tồn tại và vùng drivable phủ lên xe.
+   ↻ Rework vì 0/64 nhãn có lỗi nặng. Phần VN03/VN04 đã được thay bằng XML mới; mẫu kiểm lại vẫn có 9 lỗi chính cần sửa, không dùng kết quả cũ của track đã đổi ID.
 
 ### Đoàn Quang Minh — `doanquangminh14`
 
@@ -42,13 +42,13 @@
 
 3. Nhóm quyết định Release, Hold hay Rework? Dẫn cỡ mẫu và số liệu QC giải thích quyết định.
 
-   ↻ Rework. Cỡ mẫu đã đạt 64≥60, nhưng 10/64 lỗi chính bằng 15,63%, vượt ngưỡng 5%. Em phụ trách kiểm chéo VN01 sau khi nhóm sửa.
+   ↻ Rework. Cỡ mẫu đã đạt 64≥60, nhưng 9/64 lỗi chính bằng 14,06%, vượt ngưỡng 5%. Em phụ trách kiểm chéo VN01 sau khi nhóm sửa.
 
 ### Mai Quang Khải — `twilightzone2914`
 
 1. Chỉ số đồng thuận nào thay đổi rõ nhất từ v0 sang v1? Ghi cả hai giá trị.
 
-   Số ID switch trên 100 track-frame khớp của 6 phép so giảm từ 3,465 xuống 0,920. Đây là chỉ số giữa các bản gán, không phải số lỗi QC đã xác nhận.
+   Số ID switch trên 100 track-frame khớp của 6 phép so giảm từ 3,465 xuống 0,886. Đây là chỉ số giữa các bản gán, không phải số lỗi QC đã xác nhận.
 
 2. Quy tắc hoặc ca biên nào khó xử lý nhất? Ghi Rule ID hoặc CR ID và một clip/frame minh họa.
 
@@ -56,13 +56,13 @@
 
 3. Nhóm quyết định Release, Hold hay Rework? Dẫn cỡ mẫu và số liệu QC giải thích quyết định.
 
-   ↻ Rework dựa trên 64 nhãn, gồm 6 lỗi nặng, 10 lỗi chính và 0 lỗi nhẹ. Em phụ trách tổng hợp phiếu QC, team-gold và kết quả kiểm lại sau sửa.
+   ↻ Rework dựa trên 64 nhãn, gồm 0 lỗi nặng, 9 lỗi chính và 0 lỗi nhẹ. Em phụ trách tổng hợp phiếu QC, team-gold và kết quả kiểm lại sau sửa.
 
 ### Nguyễn Gia Huy — `VamosHuiJia`
 
 1. Chỉ số đồng thuận nào thay đổi rõ nhất từ v0 sang v1? Ghi cả hai giá trị.
 
-   F1 trung bình 6 phép so tăng từ 0,507 lên 0,569. Mức tăng chưa đủ để Release vì mẫu QC vẫn có 6 lỗi nặng.
+   F1 trung bình 6 phép so tăng từ 0,507 lên 0,600. Mức tăng chưa đủ để Release vì mẫu QC vẫn có 0 lỗi nặng.
 
 2. Quy tắc hoặc ca biên nào khó xử lý nhất? Ghi Rule ID hoặc CR ID và một clip/frame minh họa.
 
@@ -70,7 +70,7 @@
 
 3. Nhóm quyết định Release, Hold hay Rework? Dẫn cỡ mẫu và số liệu QC giải thích quyết định.
 
-   ↻ Rework. Mẫu 64 nhãn có 6 lỗi nặng và tỷ lệ lỗi chính 15,63%. Em tổng hợp báo cáo, dữ liệu Drive và slide; chỉ chốt Release sau khi các lỗi được sửa và kiểm lại đạt ngưỡng.
+   ↻ Rework. Mẫu 64 nhãn có 0 lỗi nặng và tỷ lệ lỗi chính 14,06%. Em tổng hợp báo cáo, dữ liệu Drive và slide; chỉ chốt Release sau khi các lỗi được sửa và kiểm lại đạt ngưỡng.
 
 ## Retro nhóm (3 điểm)
 
@@ -98,8 +98,14 @@ Chưa có quy tắc nào thay đổi: 4 CR vẫn chờ phản hồi, nên cả 5
 
 ### Nếu thu thập lại dữ liệu, nhóm sẽ thay đổi gì (nguồn, loại cảnh, cách chọn overlap clip)?
 
-Em sẽ giữ nguồn có giấy phép rõ, xác minh ngày quay mâu thuẫn của VN05 và kiểm đủ loại cảnh trước khi khóa danh sách. Hai overlap sẽ gồm 1 giao lộ có đèn nhìn rõ và 1 đoạn vạch mờ/che khuất. Bộ ảnh phải thống nhất 1280×720 ngay từ đầu. VN07/VN08 hiện dùng ảnh theo bộ 10 s / 2 fps, đã ghi 2 lỗi QCD-27; cần kiểm mốc 0,0; 0,2; …; 3,8 s thay vì chỉ đếm đủ 20 ảnh.
+Em sẽ giữ nguồn có giấy phép rõ, xác minh ngày quay mâu thuẫn của VN05 và kiểm đủ loại cảnh trước khi khóa danh sách. Hai overlap sẽ gồm 1 giao lộ có đèn nhìn rõ và 1 đoạn vạch mờ/che khuất. Bộ ảnh phải thống nhất 1280×720 ngay từ đầu. VN07/VN08 hiện dùng ảnh theo bộ 10 s / 2 fps, đã ghi 4 lỗi QCD-27; cần kiểm mốc 0,0; 0,2; …; 3,8 s thay vì chỉ đếm đủ 20 ảnh.
 
 ## Exit ticket qua form lớp
 
 Phần trắc nghiệm cá nhân được thu qua form lớp, gồm tính F1, đếm flicker và chọn nguồn hợp lệ. Hồ sơ này lưu phần tự chấm và retro; kết quả nộp form do hệ thống của lớp ghi nhận.
+
+### Cập nhật sau hợp nhất main ngày 05/12/2026
+
+Đã nhận 4 XML v1 mới của Việt và ghi chú thu thập của Minh. IAA tính lại đủ 3 người: F1 trung bình 0,507 → 0,600; ID switch/100 track-frame 3,465 → 0,886. Mẫu QC VN03/VN04 đã kiểm lại theo ID mới; tổng 64 nhãn hiện có 0 lỗi nặng, 9 lỗi chính (14,06%), 0 lỗi nhẹ. Quyết định vẫn ↻ Rework vì tỷ lệ lỗi chính >5%. Điểm F1 tham khảo so team-gold là 8,73/13.
+
+Ghi chú của Minh xác nhận VN05/VN06 cũng dùng 10 s / 2 fps; cùng VN07/VN08 có 4 lỗi QCD-27 nhẹ, đếm riêng khỏi mẫu nhãn. Kết quả trước khi nhận XML mới được giữ trong lịch sử Git; khi có khác biệt, dùng bảng QC và báo cáo mới nhất.

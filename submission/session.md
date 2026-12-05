@@ -41,7 +41,13 @@ Session tag chỉ nhận diện mã phiên, không chứng minh phân công trê
 ## Kết quả kiểm và quyết định
 
 - Có **200 ảnh 1280×720**, 20 ảnh/clip; 200 hash file khác nhau.
-- VN07/VN08 còn dùng bộ ảnh được hồ sơ thu thập ghi **10 giây / 2 fps**, khác yêu cầu 4 giây / 5 fps; đã ghi **2 lỗi QCD-27 mức nhẹ**.
-- Mẫu QC gồm **64 nhãn**: **6 lỗi nặng, 10 lỗi chính (15,63%), 0 lỗi nhẹ**; lỗi dữ liệu đếm riêng.
+- VN07/VN08 còn dùng bộ ảnh được hồ sơ thu thập ghi **10 giây / 2 fps**, khác yêu cầu 4 giây / 5 fps; đã ghi **4 lỗi QCD-27 mức nhẹ**.
+- Mẫu QC gồm **64 nhãn**: **0 lỗi nặng, 9 lỗi chính (14,06%), 0 lỗi nhẹ**; lỗi dữ liệu đếm riêng.
 - Quyết định: **↻ Rework**, khớp `qc2_sheet.csv`, `gold_report.md` và memo `decision.md`.
 - Còn **4 CR chờ phản hồi**; guideline v1 giữ 5 quy tắc v0. Việc thêm hồ sơ phiên và metadata không được tính là đã sửa các lỗi này.
+
+### Cập nhật sau hợp nhất main ngày 05/12/2026
+
+Đã nhận 4 XML v1 mới của Việt và ghi chú thu thập của Minh. IAA tính lại đủ 3 người: F1 trung bình 0,507 → 0,600; ID switch/100 track-frame 3,465 → 0,886. Mẫu QC VN03/VN04 đã kiểm lại theo ID mới; tổng 64 nhãn hiện có 0 lỗi nặng, 9 lỗi chính (14,06%), 0 lỗi nhẹ. Quyết định vẫn ↻ Rework vì tỷ lệ lỗi chính >5%. Điểm F1 tham khảo so team-gold là 8,73/13.
+
+Ghi chú của Minh xác nhận VN05/VN06 cũng dùng 10 s / 2 fps; cùng VN07/VN08 có 4 lỗi QCD-27 nhẹ, đếm riêng khỏi mẫu nhãn. Kết quả trước khi nhận XML mới được giữ trong lịch sử Git; khi có khác biệt, dùng bảng QC và báo cáo mới nhất.
