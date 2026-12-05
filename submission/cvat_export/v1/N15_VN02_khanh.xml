@@ -8,7 +8,7 @@
       <mode>annotation</mode>
       <overlap>0</overlap>
       <created>2026-12-04 14:59:05.380329+00:00</created>
-      <updated>2026-12-04 15:40:34.764691+00:00</updated>
+      <updated>2026-12-05 01:52:47.272718+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -175,7 +175,7 @@ other</values>
         </label>
       </labels>
     </job>
-    <dumped>2026-12-04 15:42:14.868460+00:00</dumped>
+    <dumped>2026-12-05 01:53:01.152638+00:00</dumped>
   </meta>
   <track id="0" label="traffic_sign" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="501.00" ytl="336.00" xbr="523.00" ybr="357.00" z_order="0">
@@ -769,7 +769,7 @@ other</values>
     </polyline>
     <polyline frame="3" keyframe="1" outside="0" occluded="0" points="985.00,453.00;1130.00,456.00;1278.00,458.00" z_order="0">
     </polyline>
-    <polyline frame="4" keyframe="1" outside="0" occluded="0" points="1016.30,454.70;1160.00,455.00;1278.00,456.00" z_order="0">
+    <polyline frame="4" keyframe="1" outside="0" occluded="0" points="1012.40,453.40;1160.00,455.00;1278.00,456.00" z_order="0">
     </polyline>
     <polyline frame="5" keyframe="1" outside="0" occluded="0" points="1023.10,453.90;1108.90,459.80;1278.00,459.00" z_order="0">
     </polyline>
@@ -933,7 +933,7 @@ other</values>
     </polygon>
   </track>
   <track id="17" label="drivable" source="manual">
-    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="1138.10,719.00;1279.00,719.00;1279.00,515.00;1255.00,548.00;1220.00,550.00;1170.00,525.00;1160.00,510.00;1115.00,510.00;1075.00,490.00;1075.00,452.00;940.00,452.00;915.00,478.00;925.00,545.00;903.30,555.80" z_order="-1">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="1138.10,719.00;1279.00,719.00;1279.00,515.00;1255.00,548.00;1220.00,550.00;1170.00,525.00;1160.00,510.00;1115.00,510.00;1075.00,490.00;1075.00,452.00;940.00,452.00;915.00,478.00;943.30,546.90;929.30,569.30" z_order="-1">
       <attribute name="area_type">alternative</attribute>
     </polygon>
     <polygon frame="1" keyframe="1" outside="0" occluded="0" points="857.60,524.20;860.00,520.00;862.00,448.00;960.00,450.00;1115.00,455.00;1118.00,495.00;1150.00,505.00;1200.00,495.00;1210.00,520.00;1262.00,535.00;1279.00,520.00;1279.00,719.00;1137.80,719.00" z_order="-1">
@@ -945,7 +945,7 @@ other</values>
     <polygon frame="3" keyframe="1" outside="0" occluded="0" points="798.30,483.00;805.00,465.00;830.00,447.00;985.00,453.00;1278.00,459.00;1279.00,719.00;1137.80,719.00" z_order="-1">
       <attribute name="area_type">alternative</attribute>
     </polygon>
-    <polygon frame="4" keyframe="1" outside="0" occluded="0" points="794.40,480.10;800.00,462.00;830.00,447.00;975.00,449.00;1110.00,456.00;1278.00,460.00;1279.00,719.00;1138.10,719.00" z_order="-1">
+    <polygon frame="4" keyframe="1" outside="0" occluded="0" points="794.40,480.10;800.00,462.00;836.50,462.50;975.00,453.00;1110.00,456.00;1278.00,460.00;1279.00,719.00;1138.10,719.00" z_order="-1">
       <attribute name="area_type">alternative</attribute>
     </polygon>
     <polygon frame="5" keyframe="1" outside="0" occluded="0" points="783.00,471.80;790.00,455.00;830.00,447.00;978.00,460.60;1110.00,465.90;1278.00,459.00;1279.00,719.00;1138.60,719.00" z_order="-1">
