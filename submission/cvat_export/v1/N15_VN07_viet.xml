@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <annotations>
   <version>1.1</version>
   <meta>
@@ -7,19 +7,26 @@
       <size>20</size>
       <mode>annotation</mode>
       <overlap>0</overlap>
+      <bugtracker></bugtracker>
       <created>2026-12-04 17:15:16.922633+00:00</created>
-      <updated>2026-12-04 18:59:00.883420+00:00</updated>
+      <updated>2026-12-05 02:31:13.473638+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
-      <frame_filter />
+      <frame_filter></frame_filter>
       <segments>
         <segment>
           <id>21</id>
           <start>0</start>
           <stop>19</stop>
+          <url>http://localhost:8080/api/jobs/21/dataset/export/api/jobs/21</url>
         </segment>
       </segments>
+      <owner>
+        <username>vietnguyen10022001@gmail.com</username>
+        <email>vietnguyen10022001@gmail.com</email>
+      </owner>
+      <assignee></assignee>
       <labels>
         <label>
           <name>lane</name>
@@ -174,12 +181,8 @@ other</values>
           </attributes>
         </label>
       </labels>
-      <original_size>
-        <width>1280</width>
-        <height>720</height>
-      </original_size>
     </job>
-    <dumped>2026-12-04 18:59:25.554686+00:00</dumped>
+    <dumped>2026-12-05 02:31:37.441867+00:00</dumped>
   </meta>
   <track id="0" label="drivable" source="manual">
     <polygon frame="0" keyframe="1" outside="0" occluded="0" points="1.70,718.80;0.80,685.80;438.30,527.80;481.40,518.80;564.50,517.80;618.00,509.10;622.00,540.70;658.00,540.30;665.80,518.30;694.00,536.00;833.70,614.10;1048.20,720.00" z_order="0">
@@ -367,41 +370,41 @@ other</values>
       <attribute name="kind">single</attribute>
     </polyline>
   </track>
-  <track id="5" label="traffic_sign" source="file">
-    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="438.00" ytl="456.00" xbr="453.00" ybr="475.00" z_order="0">
+  <track id="5" label="traffic_sign" source="manual">
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="440.91" ytl="480.28" xbr="455.91" ybr="499.28" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="431.00" ytl="460.00" xbr="447.50" ybr="480.50" z_order="0">
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="420.07" ytl="482.58" xbr="436.57" ybr="503.08" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="424.00" ytl="464.00" xbr="442.00" ybr="486.00" z_order="0">
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="399.23" ytl="484.88" xbr="417.23" ybr="506.88" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="412.00" ytl="467.00" xbr="431.00" ybr="490.50" z_order="0">
+    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="376.31" ytl="486.18" xbr="395.31" ybr="509.68" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="400.00" ytl="470.00" xbr="420.00" ybr="495.00" z_order="0">
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="353.38" ytl="487.48" xbr="373.38" ybr="512.48" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="387.50" ytl="474.00" xbr="409.00" ybr="500.50" z_order="0">
+    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="323.64" ytl="489.30" xbr="345.14" ybr="515.80" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="375.00" ytl="478.00" xbr="398.00" ybr="506.00" z_order="0">
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="293.91" ytl="491.11" xbr="316.91" ybr="519.11" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="331.50" ytl="485.00" xbr="358.00" ybr="517.00" z_order="0">
+    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="258.83" ytl="493.26" xbr="285.33" ybr="525.26" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="288.00" ytl="492.00" xbr="318.00" ybr="528.00" z_order="0">
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="223.76" ytl="495.40" xbr="253.76" ybr="531.40" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="224.00" ytl="500.00" xbr="258.00" ybr="540.00" z_order="0">
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="176.67" ytl="499.83" xbr="209.67" ybr="538.83" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="100.00" ytl="506.00" xbr="136.00" ybr="548.00" z_order="0">
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="101.74" ytl="506.00" xbr="137.74" ybr="548.00" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="0.00" ytl="506.00" xbr="38.00" ybr="552.00" z_order="0">
+    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="1.17" ytl="517.65" xbr="39.17" ybr="563.65" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
     <box frame="18" keyframe="1" outside="1" occluded="0" xtl="0.00" ytl="506.00" xbr="38.00" ybr="552.00" z_order="0">
@@ -430,13 +433,10 @@ other</values>
     <box frame="11" keyframe="1" outside="0" occluded="0" xtl="145.62" ytl="357.17" xbr="182.62" ybr="384.17" z_order="0">
       <attribute name="group">information</attribute>
     </box>
-    <box frame="12" keyframe="1" outside="1" occluded="0" xtl="143.81" ytl="336.08" xbr="187.31" ybr="369.58" z_order="0">
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="43.62" ytl="324.43" xbr="87.12" ybr="357.93" z_order="0">
       <attribute name="group">information</attribute>
     </box>
-    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="142.00" ytl="315.00" xbr="192.00" ybr="355.00" z_order="0">
-      <attribute name="group">information</attribute>
-    </box>
-    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="40.00" ytl="312.00" xbr="95.00" ybr="356.00" z_order="0">
+    <box frame="13" keyframe="1" outside="1" occluded="0" xtl="142.00" ytl="315.00" xbr="192.00" ybr="355.00" z_order="0">
       <attribute name="group">information</attribute>
     </box>
     <box frame="15" keyframe="1" outside="1" occluded="0" xtl="40.00" ytl="312.00" xbr="95.00" ybr="356.00" z_order="0">
@@ -531,23 +531,20 @@ other</values>
       <attribute name="group">mandatory</attribute>
     </box>
   </track>
-  <track id="9" label="traffic_sign" source="file">
-    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="1005.00" ytl="392.00" xbr="1025.00" ybr="416.00" z_order="0">
+  <track id="9" label="traffic_sign" source="manual">
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="964.42" ytl="395.65" xbr="987.16" ybr="425.20" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="1025.00" ytl="385.00" xbr="1048.00" ybr="412.00" z_order="0">
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="1020.39" ytl="383.22" xbr="1051.35" ybr="423.46" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="1056.50" ytl="376.50" xbr="1082.00" ybr="405.00" z_order="0">
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="1098.94" ytl="361.76" xbr="1138.10" ybr="412.70" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="1088.00" ytl="368.00" xbr="1116.00" ybr="398.00" z_order="0">
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="1209.17" ytl="334.21" xbr="1249.97" ybr="402.63" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
-    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="1122.00" ytl="365.00" xbr="1154.00" ybr="398.00" z_order="0">
-      <attribute name="group">prohibitory</attribute>
-    </box>
-    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="1210.00" ytl="372.00" xbr="1246.00" ybr="410.00" z_order="0">
+    <box frame="13" keyframe="1" outside="1" occluded="0" xtl="1122.00" ytl="365.00" xbr="1154.00" ybr="398.00" z_order="0">
       <attribute name="group">prohibitory</attribute>
     </box>
     <box frame="15" keyframe="1" outside="1" occluded="0" xtl="1210.00" ytl="372.00" xbr="1246.00" ybr="410.00" z_order="0">
