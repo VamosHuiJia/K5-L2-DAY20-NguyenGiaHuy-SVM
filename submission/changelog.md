@@ -2,7 +2,7 @@
 
 Chưa áp dụng thay đổi
 
-*(Theo quy tắc nộp bài khi CR còn chờ duyệt: cả 4 đề xuất `CR-N15-01` đến `CR-N15-04` trong `submission/cr_form.csv` đang ở trạng thái `chờ duyệt` từ Coach, nên `submission/guideline_v1.pdf` tạm giữ nguyên toàn bộ 5 quy tắc của `guideline_v0.pdf` và chưa sửa quy tắc nào chưa được duyệt. Khi Coach phản hồi duyệt, chỉ áp dụng các CR có trạng thái `đã duyệt` vào `guideline_v1.pdf` và điền bảng thay đổi tương ứng.)*
+Em giữ nguyên 5 quy tắc của guideline v0 trong bản v1. Bốn CR-N15-01 đến CR-N15-04 hiện ghi chờ phản hồi; hồ sơ chưa có CR được duyệt. Theo báo cáo tiến độ ngày 05/12/2026, Coach cho bỏ bước gửi form nên nhóm lưu đề xuất trong cr_form.csv. Việc sửa nhãn theo quy tắc đang có và chuyển tọa độ VN03/VN04 không làm thay đổi nội dung guideline.
 
 ## Nhật ký đề xuất đang chờ duyệt (`submission/cr_form.csv`)
 
