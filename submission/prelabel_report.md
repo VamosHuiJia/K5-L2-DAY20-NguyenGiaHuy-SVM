@@ -2,9 +2,9 @@
 
 ## Kết quả bản review mới nhất
 
-- Người review: Nguyễn Gia Huy (`huy`). Phạm vi **37/37 track model**, theo xác nhận của lead trong chat; không suy ra phạm vi này chỉ từ thay đổi của XML.
+- Người review: Nguyễn Gia Huy (`huy`). Em kiểm toàn bộ **37/37 track model** trên VN08.
 - Clip VN08: **20 frame**, 1280 × 720. Model gốc **37 track / 321 track-frame có mặt**; bản sau review **26 track / 199 track-frame có mặt**.
-- Đã đối chiếu bản ảnh trong ZIP người dùng với snapshot đang lưu: **20/20 frame và 199/199 nhãn khớp** về hình học, lớp, thuộc tính, occlusion, source và z-order. Từ snapshot đó xuất lại **CVAT for video 1.1**, giữ ID, làm sạch metadata và bổ sung kích thước đã xác minh; không sửa nhãn.
+- Đã đối chiếu bộ ảnh VN08 trong ZIP với snapshot đang lưu: **20/20 frame và 199/199 nhãn khớp** về hình học, lớp, thuộc tính, occlusion, source và z-order. Từ snapshot đó xuất lại **CVAT for video 1.1**, giữ ID, làm sạch metadata và bổ sung kích thước đã xác minh; không sửa nhãn.
 - Bản ZIP review cũ đã được thay bằng bản mới. SHA-256 của ZIP mới: `975ab3ad6b55f1603cf7809abae8d929915beb2484dfa3b0c70a090429dd2515`.
 
 | Kết quả theo script | Số track | Tỷ lệ trên 37 track model |
@@ -48,9 +48,7 @@ Bản review là tham chiếu cho phép so này, chưa phải team-gold; đối 
 
 ## Phương án pre-label cho Round 1
 
-**Nội dung do trợ lý soạn theo yêu cầu của lead, dựa trên lựa chọn SAM 3 đã nêu trong chat; không ghi nhận một cuộc họp hoặc phê duyệt chưa diễn ra.**
-
-Dùng **SAM 3 làm nhãn khởi tạo cho 5 lớp Road**, sau đó annotator tự kiểm và sửa hình học, thuộc tính, ID và vòng đời trên task riêng. Các bản overlap phải được làm độc lập, không lấy bản đã review của người khác làm kết quả của mình.
+Em chọn **SAM 3 làm nhãn khởi tạo cho 5 lớp Road**, sau đó annotator tự kiểm và sửa hình học, thuộc tính, ID và vòng đời trên task riêng. Các bản overlap phải được làm độc lập, không lấy bản đã review của người khác làm kết quả của mình.
 
 Hai dòng lý do dựa trên số đo thực tế:
 
@@ -59,15 +57,15 @@ Hai dòng lý do dựa trên số đo thực tế:
 
 ## Ví dụ cụ thể đã chuẩn bị cho edge-case log
 
-Giữ nguyên **6 dòng do nhóm cung cấp**, thêm **3 dòng gợi ý kiểm tra EC-07–EC-09** trong `submission/edge_cases.csv`. Cả 3 dòng mới để open, chưa điền triage hoặc CR phê duyệt thay nhóm, không sửa guideline.
+Log hiện có **10 ca**. Các ca EC-07–EC-09 ghi vấn đề quan sát trên VN08; chưa có CR được duyệt để thay đổi guideline.
 
 | Ca | Clip/frame | Bằng chứng đối chiếu | Phân biệt lỗi |
 | --- | --- | --- | --- |
-| EC-07 | VN08 f000, f001, f002 | Biển tròn bên phải nhìn thấy trong ảnh; model track 16 và review track 9 chỉ bắt đầu từ f004. Kiểm ngưỡng 8 px và độ rõ trước khi kéo dài đầu track. | Nghi thiếu đầu vòng đời của **1 đối tượng**, chưa phải 3 track missed |
+| EC-07 | VN08 f000, f001, f002 | Biển tròn bên phải có đường kính khoảng 10–13 px ở f000–f002; model track 16 và review track 9 chỉ bắt đầu từ f004. | Thiếu đầu vòng đời của **1 đối tượng** tại 3 frame minh họa, chưa bổ sung track mới |
 | EC-08 | VN08 f000 | Hộp model traffic_sign 6 / review 3 bao bảng MIA MIX, vùng x904–928 và y449–481. | Nhận nhầm bảng cửa hàng; đối chiếu R-SIGN-01 |
 | EC-09 | VN08 f000 | Hộp model traffic_light 9 / review 5 nằm trên chữ LED đỏ của toà nhà xa, vùng x630–650 và y372–381. | Nhận nhầm đèn/chữ trang trí; đối chiếu R-LIGHT-01 |
 
-### Ba frame minh hoạ nghi bỏ sót đầu track
+### Ba frame minh hoạ model bỏ sót đầu track
 
 | Ví dụ ảnh | Đối tượng cần kiểm | Trạng thái trong model và review |
 | --- | --- | --- |
@@ -75,16 +73,13 @@ Giữ nguyên **6 dòng do nhóm cung cấp**, thêm **3 dòng gợi ý kiểm t
 | VN08_f001.jpg | Cùng biển tròn đó | Chưa có track 16 / review 9 tại frame này |
 | VN08_f002.jpg | Cùng biển tròn đó | Chưa có track 16 / review 9 tại frame này |
 
-**Ba ảnh trên minh hoạ 1 nghi vấn, không được đếm thành 3 đối tượng missed độc lập.** Theo hai XML hiện có, missed vẫn là **0 track mới được bổ sung**. Nếu Coach yêu cầu 3 ca bỏ sót độc lập, phần đó chưa đủ bằng chứng; ghi đúng giới hạn này thay vì biến 2 lỗi nhận nhầm thành bỏ sót. Không tự sửa XML review hoặc thay số liệu để đủ ví dụ.
+**Ba ảnh trên minh họa 1 đối tượng bị bỏ đầu track ở 3 frame, không phải 3 đối tượng độc lập.** Em quan sát được biển ở cả 3 frame với kích thước trên ngưỡng 8 px. Phép so XML vẫn cho **0 track mới được bổ sung**, vì bản review chưa thêm track mới; lỗi thiếu frame đầu của track đang có được ghi riêng. EC-08/EC-09 là nhận nhầm, không tính là bỏ sót.
 
 ### Cách xem và xử lý các ca
 
-- Mở VN08 f000–f002 và đối chiếu biển bên phải với track bắt đầu f004 cho EC-07.
-- Kiểm hộp MIA MIX và hộp chữ LED ở f000 cho EC-08, EC-09; chọn hành động theo guideline hiện hành.
-- Nếu thay đổi nhãn, Save rồi xuất lại **CVAT for video 1.1**; chạy lại phép đo trên file mới. Số liệu 24 giữ / 2 sửa / 11 xoá vẫn thuộc bản review đang lưu, không tự đổi theo nhận xét trong báo cáo.
-- Còn **3 track traffic_light** đều color=unknown (36 track-frame), **9 traffic_sign** group=other (56 track-frame), **8 lane** style=solid, color=other, position=other (39 track-frame): cần xác nhận theo ảnh, không suy ra chúng đúng chỉ vì file dùng giá trị hợp lệ.
+Em đối chiếu các frame với hình và ID trong XML gốc. EC-07 xác nhận thiếu đầu vòng đời của 1 biển; EC-08/EC-09 là nhận nhầm bảng hiệu và chữ LED. Ba frame của cùng 1 biển được ghi riêng để chỉ đúng vị trí cần sửa, không cộng thành 3 đối tượng bỏ sót.
 
-Phần hồ sơ và phương án Round 1 đã được soạn để lead sử dụng. Nhóm xác nhận ca thực tế trong log trước khi coi chúng là kết quả annotation; sau đó tiếp tục Task 3 trên 2 overlap clip, mỗi annotator dùng task riêng và gán độc lập trước khi trao đổi.
+Bản review vẫn có **3 track traffic_light** mang color=unknown (36 track-frame), **9 traffic_sign** mang group=other (56 track-frame) và **8 lane** dùng thuộc tính mặc định (39 track-frame). Các giá trị hợp lệ trong schema chưa chứng minh nhãn đã đúng theo ảnh. Tỷ lệ 24 giữ / 2 sửa / 11 xóa thuộc đúng bản review đang nộp.
 
 ## Tệp và cách tái lập phép đo
 

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <annotations>
   <version>1.1</version>
   <meta>
@@ -7,26 +7,19 @@
       <size>20</size>
       <mode>annotation</mode>
       <overlap>0</overlap>
-      <bugtracker></bugtracker>
       <created>2026-12-04 18:47:25.323539+00:00</created>
-      <updated>2026-12-05 02:23:54.683000+00:00</updated>
+      <updated>2026-12-04 19:36:22.617228+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
-      <frame_filter></frame_filter>
+      <frame_filter />
       <segments>
         <segment>
           <id>22</id>
           <start>0</start>
           <stop>19</stop>
-          <url>http://localhost:8080/api/jobs/22/dataset/export/api/jobs/22</url>
         </segment>
       </segments>
-      <owner>
-        <username>vietnguyen10022001@gmail.com</username>
-        <email>vietnguyen10022001@gmail.com</email>
-      </owner>
-      <assignee></assignee>
       <labels>
         <label>
           <name>lane</name>
@@ -181,8 +174,12 @@ other</values>
           </attributes>
         </label>
       </labels>
+      <original_size>
+        <width>1280</width>
+        <height>720</height>
+      </original_size>
     </job>
-    <dumped>2026-12-05 02:24:34.681008+00:00</dumped>
+    <dumped>2026-12-04 20:17:14.202442+00:00</dumped>
   </meta>
   <track id="0" label="drivable" source="manual">
     <polygon frame="0" keyframe="1" outside="0" occluded="0" points="45.00,720.00;104.60,615.40;110.90,555.30;111.90,498.30;92.00,484.30;143.80,481.30;151.00,537.60;245.40,547.60;385.00,548.50;413.70,465.70;539.50,466.10;571.80,448.80;578.70,499.90;699.40,499.90;708.90,479.40;753.20,476.90;752.30,556.70;781.40,628.00;871.70,688.20;913.50,639.90;942.80,509.70;924.70,462.30;995.60,460.00;1097.10,515.90;1221.20,556.30;1274.50,558.70;1280.00,639.10;1277.70,714.80;1073.00,720.00;925.00,720.00" z_order="0">
@@ -422,64 +419,64 @@ other</values>
   </track>
   <track id="6" label="traffic_sign" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="522.76" ytl="335.02" xbr="544.76" ybr="365.02" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="1" keyframe="0" outside="0" occluded="0" xtl="519.32" ytl="331.27" xbr="542.07" ybr="362.27" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="2" keyframe="0" outside="0" occluded="0" xtl="515.88" ytl="327.51" xbr="539.38" ybr="359.51" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="3" keyframe="0" outside="0" occluded="0" xtl="512.44" ytl="323.76" xbr="536.69" ybr="356.76" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="4" keyframe="1" outside="0" occluded="0" xtl="509.00" ytl="320.00" xbr="534.00" ybr="354.00" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="5" keyframe="0" outside="0" occluded="0" xtl="502.94" ytl="316.21" xbr="528.94" ybr="351.21" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="6" keyframe="0" outside="0" occluded="0" xtl="496.88" ytl="312.42" xbr="523.88" ybr="348.42" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="7" keyframe="0" outside="0" occluded="0" xtl="490.83" ytl="308.63" xbr="518.83" ybr="345.63" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="8" keyframe="1" outside="0" occluded="0" xtl="484.77" ytl="304.84" xbr="513.77" ybr="342.84" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="9" keyframe="0" outside="0" occluded="0" xtl="481.40" ytl="300.20" xbr="511.40" ybr="339.45" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="10" keyframe="1" outside="0" occluded="0" xtl="478.02" ytl="295.56" xbr="509.02" ybr="336.06" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="11" keyframe="0" outside="0" occluded="0" xtl="474.96" ytl="291.73" xbr="506.96" ybr="333.48" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="12" keyframe="1" outside="0" occluded="0" xtl="471.90" ytl="287.91" xbr="504.90" ybr="330.91" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="13" keyframe="0" outside="0" occluded="0" xtl="467.90" ytl="283.95" xbr="501.90" ybr="329.20" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="14" keyframe="0" outside="0" occluded="0" xtl="463.90" ytl="280.00" xbr="498.90" ybr="327.50" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="15" keyframe="0" outside="0" occluded="0" xtl="459.90" ytl="276.04" xbr="495.90" ybr="325.79" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="16" keyframe="1" outside="0" occluded="0" xtl="455.90" ytl="272.08" xbr="492.90" ybr="324.08" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="17" keyframe="0" outside="0" occluded="0" xtl="453.11" ytl="261.71" xbr="491.11" ybr="315.71" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="18" keyframe="1" outside="0" occluded="0" xtl="450.32" ytl="251.33" xbr="489.32" ybr="307.33" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="19" keyframe="1" outside="0" occluded="0" xtl="443.90" ytl="243.39" xbr="483.90" ybr="301.39" z_order="0">
-      <attribute name="group">supplementary</attribute>
+      <attribute name="group">information</attribute>
     </box>
   </track>
   <track id="7" label="traffic_sign" source="manual">
@@ -591,16 +588,8 @@ other</values>
       <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
-    <box frame="11" keyframe="1" outside="1" occluded="0" xtl="1208.00" ytl="198.00" xbr="1232.00" ybr="224.00" z_order="0">
-      <attribute name="color">red</attribute>
-      <attribute name="type">vehicle</attribute>
-    </box>
   </track>
   <track id="10" label="traffic_light" source="manual">
-    <box frame="11" keyframe="1" outside="1" occluded="0" xtl="1162.00" ytl="388.00" xbr="1178.00" ybr="408.00" z_order="0">
-      <attribute name="color">red</attribute>
-      <attribute name="type">vehicle</attribute>
-    </box>
     <box frame="13" keyframe="1" outside="0" occluded="0" xtl="1162.00" ytl="388.00" xbr="1178.00" ybr="408.00" z_order="0">
       <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
@@ -668,19 +657,19 @@ other</values>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="12" keyframe="1" outside="0" occluded="0" xtl="606.50" ytl="320.16" xbr="644.23" ybr="353.98" z_order="0">
-      <attribute name="color">red</attribute>
+      <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="13" keyframe="0" outside="0" occluded="0" xtl="609.08" ytl="317.56" xbr="646.62" ybr="351.31" z_order="0">
-      <attribute name="color">red</attribute>
+      <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="14" keyframe="0" outside="0" occluded="0" xtl="611.65" ytl="314.97" xbr="649.02" ybr="348.64" z_order="0">
-      <attribute name="color">red</attribute>
+      <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="15" keyframe="0" outside="0" occluded="0" xtl="614.23" ytl="312.38" xbr="651.41" ybr="345.97" z_order="0">
-      <attribute name="color">red</attribute>
+      <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="16" keyframe="1" outside="0" occluded="0" xtl="616.80" ytl="309.78" xbr="653.81" ybr="343.30" z_order="0">
@@ -750,19 +739,19 @@ other</values>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="12" keyframe="1" outside="0" occluded="0" xtl="669.95" ytl="320.67" xbr="701.63" ybr="347.66" z_order="0">
-      <attribute name="color">red</attribute>
+      <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="13" keyframe="0" outside="0" occluded="0" xtl="671.69" ytl="317.72" xbr="704.68" ybr="344.67" z_order="0">
-      <attribute name="color">red</attribute>
+      <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="14" keyframe="0" outside="0" occluded="0" xtl="673.43" ytl="314.77" xbr="707.74" ybr="341.68" z_order="0">
-      <attribute name="color">red</attribute>
+      <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="15" keyframe="0" outside="0" occluded="0" xtl="675.16" ytl="311.81" xbr="710.79" ybr="338.69" z_order="0">
-      <attribute name="color">red</attribute>
+      <attribute name="color">unknown</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="16" keyframe="1" outside="0" occluded="0" xtl="676.90" ytl="308.86" xbr="713.84" ybr="335.70" z_order="0">

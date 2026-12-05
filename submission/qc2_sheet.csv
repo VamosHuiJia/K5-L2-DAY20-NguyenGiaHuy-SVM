@@ -1,0 +1,86 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+N15-VN01-f000-t3,VN01,0,3,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Đoàn Quang Minh. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN01-f006-t3,VN01,6,3,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Đoàn Quang Minh. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN01-f012-t3,VN01,12,3,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Đoàn Quang Minh. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN01-f019-t3,VN01,19,3,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Đoàn Quang Minh. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN01-f000-t0,VN01,0,0,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Đoàn Quang Minh. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN01-f019-t0,VN01,19,0,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Đoàn Quang Minh. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN01-f012-t2,VN01,12,2,traffic_sign,,,,no,Phụ trách khắc phục/kiểm chéo: Đoàn Quang Minh. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN01-f019-t2,VN01,19,2,traffic_sign,,,,no,Phụ trách khắc phục/kiểm chéo: Đoàn Quang Minh. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN03-f000-t3,VN03,0,3,lane,QC1-03,nặng,R-SIGN-01,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Polyline lane nằm trên phần đường không có vạch sơn; không có bằng chứng cho vạch đã gán.
+N15-VN03-f006-t3,VN03,6,3,lane,QC1-03,nặng,R-SIGN-01,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Polyline lane nằm trên phần đường không có vạch sơn; không có bằng chứng cho vạch đã gán.
+N15-VN03-f012-t3,VN03,12,3,lane,QC1-03,nặng,R-SIGN-01,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Polyline lane nằm trên phần đường không có vạch sơn; không có bằng chứng cho vạch đã gán.
+N15-VN03-f019-t3,VN03,19,3,lane,QC1-03,nặng,R-SIGN-01,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Polyline lane nằm trên phần đường không có vạch sơn; không có bằng chứng cho vạch đã gán.
+N15-VN03-f000-t0,VN03,0,0,drivable,QC1-07,chính,R-TRK-02,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Polygon drivable bao cả thân xe máy/ô tô; chưa khoét vùng bị che theo quy tắc modal.
+N15-VN03-f006-t0,VN03,6,0,drivable,QC1-07,chính,R-TRK-02,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Polygon drivable bao cả thân xe máy/ô tô; chưa khoét vùng bị che theo quy tắc modal.
+N15-VN03-f012-t0,VN03,12,0,drivable,QC1-07,chính,R-TRK-02,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Polygon drivable bao cả thân xe máy/ô tô; chưa khoét vùng bị che theo quy tắc modal.
+N15-VN03-f019-t0,VN03,19,0,drivable,QC1-07,chính,R-TRK-02,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Polygon drivable bao cả thân xe máy/ô tô; chưa khoét vùng bị che theo quy tắc modal.
+N15-VN04-f012-t3,VN04,12,3,lane,QC1-03,nặng,R-SIGN-01,no,"Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Camera đã rẽ nhưng lane vẫn kéo về vị trí cũ, đi qua xe/vỉa hè thay vì vạch sơn."
+N15-VN04-f019-t3,VN04,19,3,lane,QC1-03,nặng,R-SIGN-01,no,"Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Camera đã rẽ nhưng lane vẫn kéo về vị trí cũ, đi qua xe/vỉa hè thay vì vạch sơn."
+N15-VN04-f000-t0,VN04,0,0,drivable,QC1-07,chính,R-TRK-02,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Drivable tràn lên vỉa hè hoặc bao thân xe/người; hình chưa theo cảnh sau khi camera rẽ.
+N15-VN04-f006-t0,VN04,6,0,drivable,QC1-07,chính,R-TRK-02,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Drivable tràn lên vỉa hè hoặc bao thân xe/người; hình chưa theo cảnh sau khi camera rẽ.
+N15-VN04-f012-t0,VN04,12,0,drivable,QC1-07,chính,R-TRK-02,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Drivable tràn lên vỉa hè hoặc bao thân xe/người; hình chưa theo cảnh sau khi camera rẽ.
+N15-VN04-f019-t0,VN04,19,0,drivable,QC1-07,chính,R-TRK-02,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Drivable tràn lên vỉa hè hoặc bao thân xe/người; hình chưa theo cảnh sau khi camera rẽ.
+N15-VN04-f012-t2,VN04,12,2,road_curb,QC1-07,chính,R-SIGN-01,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Road_curb phía phải chưa bám mép đường nhìn thấy sau khi camera rẽ.
+N15-VN04-f019-t2,VN04,19,2,road_curb,QC1-07,chính,R-SIGN-01,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Khánh. Road_curb phía phải chưa bám mép đường nhìn thấy sau khi camera rẽ.
+N15-VN05-f000-t11,VN05,0,11,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN05-f006-t11,VN05,6,11,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN05-f012-t11,VN05,12,11,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN05-f019-t11,VN05,19,11,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN05-f000-t10,VN05,0,10,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN05-f019-t10,VN05,19,10,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN05-f012-t5,VN05,12,5,lane,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN05-f019-t5,VN05,19,5,lane,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN06-f000-t1,VN06,0,1,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN06-f006-t1,VN06,6,1,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN06-f012-t1,VN06,12,1,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN06-f019-t1,VN06,19,1,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN06-f012-t0,VN06,12,0,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN06-f019-t0,VN06,19,0,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN06-f000-t2,VN06,0,2,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN06-f006-t3,VN06,6,3,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Quốc Việt. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN08-f000-t11,VN08,0,11,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Gia Huy. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN08-f006-t11,VN08,6,11,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Gia Huy. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN08-f012-t11,VN08,12,11,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Gia Huy. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN08-f019-t11,VN08,19,11,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Gia Huy. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN08-f000-t12,VN08,0,12,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Gia Huy. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN08-f006-t12,VN08,6,12,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Gia Huy. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN08-f012-t10,VN08,12,10,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Gia Huy. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN08-f019-t10,VN08,19,10,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Nguyễn Gia Huy. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN09-f000-t0,VN09,0,0,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN09-f006-t0,VN09,6,0,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN09-f012-t0,VN09,12,0,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN09-f019-t0,VN09,19,0,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN09-f000-t2,VN09,0,2,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN09-f019-t3,VN09,19,3,road_curb,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN09-f012-t1,VN09,12,1,lane,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN09-f019-t1,VN09,19,1,lane,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN10-f000-t0,VN10,0,0,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN10-f006-t0,VN10,6,0,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN10-f012-t0,VN10,12,0,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN10-f019-t0,VN10,19,0,drivable,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN10-f000-t2,VN10,0,2,lane,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN10-f006-t2,VN10,6,2,lane,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN10-f012-t2,VN10,12,2,lane,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN10-f019-t2,VN10,19,2,lane,,,,no,Phụ trách khắc phục/kiểm chéo: Mai Quang Khải. Đối tượng và ranh giới hình vẽ phù hợp ở frame đã kiểm; không suy rộng cho toàn clip.
+N15-VN01-QCD-25,VN01,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN01-QCD-27,VN01,,,,QCD-27,,,no,"Đạt kiểm file: 20 ảnh đúng tên/thứ tự, 1280×720; không có SHA-256 file trùng trong 200 ảnh. Chưa xác minh timestamp 5 fps từ video gốc."
+N15-VN02-QCD-25,VN02,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN02-QCD-27,VN02,,,,QCD-27,,,no,"Đạt kiểm file: 20 ảnh đúng tên/thứ tự, 1280×720; không có SHA-256 file trùng trong 200 ảnh. Chưa xác minh timestamp 5 fps từ video gốc."
+N15-VN03-QCD-25,VN03,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN03-QCD-27,VN03,,,,QCD-27,,,no,"Đạt kiểm file: 20 ảnh đúng tên/thứ tự, 1280×720; không có SHA-256 file trùng trong 200 ảnh. Chưa xác minh timestamp 5 fps từ video gốc."
+N15-VN04-QCD-25,VN04,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN04-QCD-27,VN04,,,,QCD-27,,,no,"Đạt kiểm file: 20 ảnh đúng tên/thứ tự, 1280×720; không có SHA-256 file trùng trong 200 ảnh. Chưa xác minh timestamp 5 fps từ video gốc."
+N15-VN05-QCD-25,VN05,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN05-QCD-27,VN05,,,,QCD-27,,,no,"Đạt kiểm file: 20 ảnh đúng tên/thứ tự, 1280×720; không có SHA-256 file trùng trong 200 ảnh. Chưa xác minh timestamp 5 fps từ video gốc."
+N15-VN06-QCD-25,VN06,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN06-QCD-27,VN06,,,,QCD-27,,,no,"Đạt kiểm file: 20 ảnh đúng tên/thứ tự, 1280×720; không có SHA-256 file trùng trong 200 ảnh. Chưa xác minh timestamp 5 fps từ video gốc."
+N15-VN07-QCD-25,VN07,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN07-QCD-27,VN07,,,,QCD-27,nhẹ,,no,"Không đạt nhịp thời gian: 20/20 ảnh hiện dùng trùng SHA-256 với bộ thu thập ban đầu được collection_notes.md và sources_khai.csv ghi 10s 2fps (mốc 0,0; 0,5; …; 9,5 s), khác yêu cầu 4s 5fps. Kích thước, tên và số lượng ảnh vẫn đúng. Cần trích lại và cập nhật nhãn."
+N15-VN08-QCD-25,VN08,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN08-QCD-27,VN08,,,,QCD-27,nhẹ,,no,"Không đạt nhịp thời gian: 20/20 ảnh hiện dùng trùng SHA-256 với bộ thu thập ban đầu được collection_notes.md và sources_khai.csv ghi 10s 2fps (mốc 0,0; 0,5; …; 9,5 s), khác yêu cầu 4s 5fps. Kích thước, tên và số lượng ảnh vẫn đúng. Cần trích lại và cập nhật nhãn."
+N15-VN09-QCD-25,VN09,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN09-QCD-27,VN09,,,,QCD-27,,,no,"Đạt kiểm file: 20 ảnh đúng tên/thứ tự, 1280×720; không có SHA-256 file trùng trong 200 ảnh. Chưa xác minh timestamp 5 fps từ video gốc."
+N15-VN10-QCD-25,VN10,,,,QCD-25,,,no,Đạt phần nguồn/giấy phép: creative_commons; CC BY 3.0 (metadata Coach); YouTube xác nhận Creative Commons Attribution. Ngày quay VN05 còn mâu thuẫn và đã ghi trong sources.csv; ngày quay là trường nếu biết.
+N15-VN10-QCD-27,VN10,,,,QCD-27,,,no,"Đạt kiểm file: 20 ảnh đúng tên/thứ tự, 1280×720; không có SHA-256 file trùng trong 200 ảnh. Chưa xác minh timestamp 5 fps từ video gốc."
+N15-PACKAGE-QCD-26,PACKAGE,,,,QCD-26,,,no,"Đạt trong phạm vi tài liệu công khai: slide không dùng ảnh, không chứa GPS; ảnh/clip và ảnh đối chiếu giữ trong Drive nhóm hoặc thư mục dữ liệu bị Git bỏ qua. Không ghi nhận đã kiểm riêng tư từng ảnh trong 200 ảnh."
